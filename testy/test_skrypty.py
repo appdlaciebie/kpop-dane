@@ -1,0 +1,108 @@
+import hashlib, json, pathlib, sys, tempfile, unittest
+from datetime import datetime, timezone
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / 'skrypty'))
+import publikuj, zbieraj
+
+NOW = datetime(2026, 12, 28, 6, tzinfo=timezone.utc)
+UC = 'https://www.youtube.com/channel/UC' + 'a' * 22
+
+
+def data():
+    return dict(version=202612272114, agencies=[dict(id='jyp', name='JYP', links=[dict(t='yt', u=UC[:-1] + 'b')])],
+                artists=[dict(id='sk', name='Stray Kids', hangul='스트레이 키즈', links=[dict(t='yt', u=UC)],
+                              stints=[dict(a='jyp')], achievements=['Stare'],
+                              facts=[dict(text='Znany fakt', source='https://a.pl/x')])])
+
+
+def feed(*entries):
+    return ('<feed xmlns="http://www.w3.org/2005/Atom" xmlns:yt="http://www.youtube.com/xml/schemas/2015">' + ''.join(
+        f'<entry><yt:videoId>{i}</yt:videoId><title>{t}</title><published>{d}T09:00:00+00:00</published></entry>'
+        for i, t, d in entries) + '</feed>').encode()
+
+
+class Collect(unittest.TestCase):
+    def test_kinds_match_app(self):
+        for t, k in [("IU 'Good girl recipe' MV Teaser", 'soon'), ('BTS in São Paulo 예고', 'soon'),
+                     ('Stray Kids "Irreplaceable" M/V', 'out'), ('Stray Kids M/V MAKING FILM', None), ('Tour vlog', None)]:
+            self.assertEqual(zbieraj.kind_of(t), k, t)
+
+    def test_dedupe_roster_age_and_failures(self):
+        artist = feed(('aaaaaaaaaaa', 'Stray Kids "A &amp; B" M/V', '2026-12-27'), ('old00000000', 'Old M/V', '2026-01-01'))
+        agency = feed(('bbbbbbbbbbb', 'Stray Kids "A &amp; B" M/V', '2026-12-27'),
+                      ('ccccccccccc', '스트레이 키즈 Teaser', '2026-12-26'), ('ddddddddddd', 'Nowy zespół Teaser', '2026-12-26'))
+        items, total, failed = zbieraj.collect(data(), [], NOW, lambda u: agency if u.endswith('b') else artist)
+        self.assertEqual((total, failed), (2, 0))
+        self.assertEqual({x['id']: x['kto'] for x in items}, {'aaaaaaaaaaa': 'sk', 'ccccccccccc': 'sk', 'ddddddddddd': 'jyp'})
+        again, _, failed = zbieraj.collect(data(), items, NOW, lambda u: b'<zepsute')
+        self.assertEqual((again, failed), (items, 2))
+
+
+class Publish(unittest.TestCase):
+    def setUp(self):
+        self.t = tempfile.TemporaryDirectory()
+        self.r = pathlib.Path(self.t.name)
+        (self.r / 'v1').mkdir()
+        self.reset()
+        (self.r / 'v1/zapowiedzi.json').write_text('[]')
+
+    def tearDown(self):
+        self.t.cleanup()
+
+    def reset(self):
+        raw = json.dumps(data(), ensure_ascii=False, indent=1)
+        (self.r / 'v1/dane.json').write_text(raw)
+        (self.r / 'v1/wersja.json').write_text(json.dumps(dict(format=1, version=202612272114, sha256='x', changes=['a'])))
+
+    def load(self, n):
+        return json.loads((self.r / 'v1' / n).read_text())
+
+    def go(self, **docs):
+        return publikuj.publish(self.r, docs, NOW)
+
+    fact = dict(typ='ciekawostka', kto='sk', tytul='Nowy fakt', url='https://b.pl/y', status='tak')
+    news = dict(typ='wiadomosc', kto='sk', tytul='Nowa płyta w styczniu', url='https://www.youtube.com/watch?v=1',
+                zrodlo='YouTube', data='2026-12-27', rodzaj='soon', status='tak')
+
+    def test_only_approved_goes_out(self):
+        out = self.go(a=self.fact, b=self.news, c={**self.fact, 'tytul': 'Czeka', 'status': 'czeka'},
+                      d={**self.fact, 'tytul': 'Odrzucone', 'status': 'nie'})
+        self.assertEqual(out['ids'], ['a', 'b'])
+        self.assertEqual([f['text'] for f in self.load('dane.json')['artists'][0]['facts']], ['Znany fakt', 'Nowy fakt'])
+        self.assertEqual([n['title'] for n in self.load('zapowiedzi.json')], ['Nowa płyta w styczniu'])
+        w = self.load('wersja.json')
+        self.assertEqual(w['version'], self.load('dane.json')['version'])
+        self.assertEqual(w['sha256'], hashlib.sha256((self.r / 'v1/dane.json').read_bytes()).hexdigest())
+
+    def test_news_alone_keeps_data_version(self):
+        self.go(b=self.news)
+        self.assertEqual(self.load('wersja.json')['version'], 202612272114)
+
+    def test_repeat_edit_withdraw(self):
+        self.go(a=self.fact, b=self.news)
+        before = (self.r / 'v1/dane.json').read_text()
+        self.go(a=self.fact, b=self.news)
+        self.assertEqual((self.r / 'v1/dane.json').read_text(), before)
+        self.go(a={**self.fact, 'tytul': 'Poprawiony'})
+        self.assertEqual([f['text'] for f in self.load('dane.json')['artists'][0]['facts']], ['Znany fakt', 'Poprawiony'])
+        self.go(a={**self.fact, 'status': 'cofnij'}, b={**self.news, 'status': 'cofnij'})
+        self.assertEqual(len(self.load('dane.json')['artists'][0]['facts']), 1)
+        self.assertEqual(self.load('zapowiedzi.json'), [])
+
+    def test_survives_new_pack(self):
+        self.go(a=self.fact)
+        self.reset()
+        self.go()
+        self.assertEqual(len(self.load('dane.json')['artists'][0]['facts']), 2)
+
+    def test_bad_items_are_reported(self):
+        out = self.go(a={**self.fact, 'url': 'javascript:alert(1)'}, b={**self.fact, 'kto': 'nikt'}, c={**self.news, 'data': 'jutro'})
+        self.assertEqual((out['ids'], set(out['bledy'])), ([], {'a', 'b', 'c'}))
+
+    def test_export_lines(self):
+        t = '<untrusted-1>\n{"id":"a","data":{"typ":"x"},"version":1}\n</untrusted-1>'
+        self.assertEqual(publikuj.read_export(t), {'a': {'typ': 'x'}})
+
+
+if __name__ == '__main__':
+    unittest.main()
