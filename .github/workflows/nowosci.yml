@@ -1,0 +1,27 @@
+name: Codzienne nowości
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['skrypty/zbieraj.py', '.github/workflows/nowosci.yml']
+permissions:
+  contents: write
+concurrency: nowosci
+jobs:
+  zbieraj:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 skrypty/zbieraj.py
+      - name: Zapisz nowe pozycje
+        run: |
+          git add robocze
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Nowe filmy z oficjalnych kanałów'
+          git pull --rebase
+          git push
