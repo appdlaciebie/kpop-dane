@@ -176,12 +176,15 @@ def export(data, fixes, labels):
     return rows
 
 
+def save(rows, path):
+    # Jeden wpis w wierszu, zwarty zapis: panel pobiera ten plik w całości.
+    path.write_text('[\n' + ',\n'.join(json.dumps(r, ensure_ascii=False, separators=(',', ':')) for r in rows) + '\n]\n')
+
+
 if __name__ == '__main__':
     if len(sys.argv) != 2:
         sys.exit(__doc__)
     import publikuj
     rows = export(publikuj.approved_data(R), publikuj.load(R / 'poprawki.json', {}), publikuj.load(R / 'napisy.json', []))
-    # Jeden wpis w wierszu, zwarty zapis: panel pobiera ten plik w całości.
-    pathlib.Path(sys.argv[1]).write_text(
-        '[\n' + ',\n'.join(json.dumps(r, ensure_ascii=False, separators=(',', ':')) for r in rows) + '\n]\n')
+    save(rows, pathlib.Path(sys.argv[1]))
     print(len(rows), 'wpisów,', sum(len(r['t']) for r in rows), 'tekstów')

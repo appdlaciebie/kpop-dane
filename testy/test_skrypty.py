@@ -1,8 +1,9 @@
 import hashlib, json, pathlib, sys, tempfile, unittest
+from unittest import mock
 from datetime import datetime, timezone
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / 'skrypty'))
-import publikuj, teksty, zbieraj
+import panel, publikuj, teksty, zbieraj
 
 NOW = datetime(2026, 12, 28, 6, tzinfo=timezone.utc)
 UC = 'https://www.youtube.com/channel/UC' + 'a' * 22
@@ -146,6 +147,29 @@ class Publish(unittest.TestCase):
         rows = teksty.export(publikuj.approved_data(self.r), publikuj.load(self.r / 'poprawki.json', {}), [])
         facts = [(t[0] == self.key('Ciekawostka'), t[3]) for t in rows[1]['t'] if t[2] == 'Ciekawostka']
         self.assertEqual(facts, [(True, 'Po zmianie'), (False, 'Nowy fakt')])
+
+    def test_panel_sends_each_order_once(self):
+        box = self.r / 'panel'
+        box.mkdir()
+        order = dict(at='2026-12-28T06:00:00.000Z', zmiany=[dict(id='a', data=self.fact), dict(id='zly', data={**self.fact, 'kto': 'nikt'})])
+        (box / 'wyslij.json').write_text(json.dumps(order))
+        self.assertEqual(panel.send(self.r, NOW)['ids'], ['a'])
+        done = json.loads((box / 'wynik.json').read_text())
+        self.assertEqual((done['at'], list(done['bledy'])), (order['at'], ['zly']))
+        self.assertIn('Nowy fakt', (box / 'teksty.json').read_text())
+        with mock.patch.object(publikuj, 'publish', wraps=publikuj.publish) as again:
+            panel.send(self.r, NOW)
+        self.assertEqual(again.call_args[0][1], {})
+        self.assertIn('Nowy fakt', [f['text'] for f in self.load('dane.json')['artists'][0]['facts']])
+
+    def test_panel_proposals(self):
+        new = dict(at='2026-12-28T06:00:00Z', propozycje=[dict(id='film1', data=self.news), dict(id='zly id', data=self.news),
+                                                          dict(id='film2', data={**self.news, 'kto': 'sk', 'rodzaj': 'x'})])
+        self.assertEqual(set(panel.propose(self.r, new, NOW)), {'zly id', 'film2'})
+        self.assertEqual(panel.propose(self.r, dict(at='2026-12-29T06:00:00Z', propozycje=[dict(id='film1', data=self.fact)]), NOW),
+                         {'film1': 'jest już w panelu'})
+        saved = json.loads((self.r / 'panel/propozycje.json').read_text())
+        self.assertEqual((saved['at'], len(saved['propozycje']), saved['propozycje'][0]['data']['status']), ('2026-12-29T06:00:00Z', 1, 'czeka'))
 
     def test_bad_items_are_reported(self):
         out = self.go(a={**self.fact, 'url': 'javascript:alert(1)'}, b={**self.fact, 'kto': 'nikt'}, c={**self.news, 'data': 'jutro'})
