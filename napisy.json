@@ -120,6 +120,10 @@
   "gdzie": "Artysta, Okno teledysku, Co nowego, Szukaj, Ustawienia"
  },
  {
+  "k": "Całość",
+  "gdzie": "Co nowego"
+ },
+ {
   "k": "Dane w aplikacji są aktualne.",
   "gdzie": "Co nowego"
  },
@@ -133,10 +137,6 @@
  },
  {
   "k": "Na oficjalnych kanałach nie ma teraz nic nowego. Zajrzyj też na inne strony artysty.",
-  "gdzie": "Co nowego"
- },
- {
-  "k": "Najnowsze",
   "gdzie": "Co nowego"
  },
  {
@@ -246,6 +246,10 @@
  {
   "k": "{n} dni temu",
   "gdzie": "Co nowego"
+ },
+ {
+  "k": "Zapowiedzi i premiery",
+  "gdzie": "Ekran startowy"
  },
  {
   "k": "Byli",
