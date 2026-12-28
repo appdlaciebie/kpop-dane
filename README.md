@@ -21,3 +21,12 @@ To nieoficjalny projekt, niezwiązany z wytwórniami ani artystami.
 - `skrypty/publikuj.py` składa `v1` z bazy, zatwierdzonych wpisów i poprawek.
 - Po podmianie `v1/dane.json` uruchom `python3 skrypty/publikuj.py`, żeby zatwierdzone wpisy i poprawki nie zniknęły.
 - Testy: `python3 testy/test_skrypty.py`
+
+## Panel online
+
+Panel na hostingu wymienia się danymi przez folder `panel/`:
+
+- `wyslij.json`: zmiany zatwierdzone w panelu. Zapisuje go panel, a `skrypty/panel.py` wstawia je do `v1` w GitHub Actions.
+- `wynik.json`: potwierdzenie dla panelu, razem z wpisami, które nie weszły.
+- `propozycje.json`: propozycje nowości do przejrzenia. Aplikacja ich nie czyta.
+- `teksty.json`: lista wszystkich tekstów do edycji w panelu.
