@@ -1,0 +1,482 @@
+[
+ {
+  "k": "Wróć do agencji",
+  "gdzie": "Agencja"
+ },
+ {
+  "k": "Rok",
+  "gdzie": "Agencja, Arena, Artysta"
+ },
+ {
+  "k": "Dziś",
+  "gdzie": "Arena"
+ },
+ {
+  "k": "Każde światełko to artysta. Stuknij sektor agencji albo przybliż palcami.",
+  "gdzie": "Arena"
+ },
+ {
+  "k": "Lista artystów",
+  "gdzie": "Arena"
+ },
+ {
+  "k": "Pokaż całą halę",
+  "gdzie": "Arena"
+ },
+ {
+  "k": "Zamknij",
+  "gdzie": "Arena"
+ },
+ {
+  "k": "Świecą artyści, którzy byli w agencjach w {rok} roku.",
+  "gdzie": "Arena"
+ },
+ {
+  "k": "Zagraj „{piosenka}”",
+  "gdzie": "Arena, Artysta"
+ },
+ {
+  "k": "Szukaj artysty",
+  "gdzie": "Arena, Płyta z agencjami (Winyl)"
+ },
+ {
+  "k": "Ustawienia",
+  "gdzie": "Arena, Płyta z agencjami (Winyl), Ustawienia, Ekran startowy"
+ },
+ {
+  "k": "Byli członkowie",
+  "gdzie": "Artysta"
+ },
+ {
+  "k": "Data urodzenia",
+  "gdzie": "Artysta"
+ },
+ {
+  "k": "Data śmierci: {data}",
+  "gdzie": "Artysta"
+ },
+ {
+  "k": "Debiut",
+  "gdzie": "Artysta"
+ },
+ {
+  "k": "Imię i nazwisko",
+  "gdzie": "Artysta"
+ },
+ {
+  "k": "Jeśli jest Ci ciężko, zadzwoń i porozmawiaj. To bezpłatne: 116 111 dla dzieci i młodzieży, 116 123 dla dorosłych.",
+  "gdzie": "Artysta"
+ },
+ {
+  "k": "Kto za co odpowiada",
+  "gdzie": "Artysta"
+ },
+ {
+  "k": "Miejsce urodzenia",
+  "gdzie": "Artysta"
+ },
+ {
+  "k": "Rodzaj",
+  "gdzie": "Artysta"
+ },
+ {
+  "k": "Status",
+  "gdzie": "Artysta"
+ },
+ {
+  "k": "W zespole do {rok}",
+  "gdzie": "Artysta"
+ },
+ {
+  "k": "Zajęcia",
+  "gdzie": "Artysta"
+ },
+ {
+  "k": "Zdjęcie całego zespołu",
+  "gdzie": "Artysta"
+ },
+ {
+  "k": "Zespół",
+  "gdzie": "Artysta"
+ },
+ {
+  "k": "poza obecnym składem",
+  "gdzie": "Artysta"
+ },
+ {
+  "k": "{kto} solo i agencje",
+  "gdzie": "Artysta"
+ },
+ {
+  "k": "{kto}, do {rok}",
+  "gdzie": "Artysta"
+ },
+ {
+  "k": "Co nowego",
+  "gdzie": "Artysta, Co nowego, Ekran startowy"
+ },
+ {
+  "k": "Wróć",
+  "gdzie": "Artysta, Okno teledysku, Co nowego, Szukaj, Ustawienia"
+ },
+ {
+  "k": "Dane w aplikacji są aktualne.",
+  "gdzie": "Co nowego"
+ },
+ {
+  "k": "Dane w aplikacji zostały uzupełnione.",
+  "gdzie": "Co nowego"
+ },
+ {
+  "k": "Filmy z oficjalnych kanałów YouTube. Stuknij, żeby zobaczyć całość.",
+  "gdzie": "Co nowego"
+ },
+ {
+  "k": "Na oficjalnych kanałach nie ma teraz nic nowego. Zajrzyj też na inne strony artysty.",
+  "gdzie": "Co nowego"
+ },
+ {
+  "k": "Najnowsze",
+  "gdzie": "Co nowego"
+ },
+ {
+  "k": "Najnowsze dane wymagają nowej wersji aplikacji.",
+  "gdzie": "Co nowego"
+ },
+ {
+  "k": "Nie ma połączenia z internetem albo YouTube nie odpowiada. Spróbuj jeszcze raz za chwilę.",
+  "gdzie": "Co nowego"
+ },
+ {
+  "k": "Nie udało się pobrać słowników. Sprawdź internet i spróbuj ponownie.",
+  "gdzie": "Co nowego"
+ },
+ {
+  "k": "Nie udało się sprawdzić nowych danych aplikacji.",
+  "gdzie": "Co nowego"
+ },
+ {
+  "k": "Nowe w aplikacji: {lista}.",
+  "gdzie": "Co nowego"
+ },
+ {
+  "k": "Nowy film",
+  "gdzie": "Co nowego"
+ },
+ {
+  "k": "Otwórz w {serwis}",
+  "gdzie": "Co nowego"
+ },
+ {
+  "k": "Pobieram słowniki tłumacza…",
+  "gdzie": "Co nowego"
+ },
+ {
+  "k": "Pokaż oryginał",
+  "gdzie": "Co nowego"
+ },
+ {
+  "k": "Pokaż tłumaczenie",
+  "gdzie": "Co nowego"
+ },
+ {
+  "k": "Premiera",
+  "gdzie": "Co nowego"
+ },
+ {
+  "k": "Premiery",
+  "gdzie": "Co nowego"
+ },
+ {
+  "k": "Przetłumaczył Tłumacz Apple",
+  "gdzie": "Co nowego"
+ },
+ {
+  "k": "Przetłumaczył Tłumacz Google",
+  "gdzie": "Co nowego"
+ },
+ {
+  "k": "Szukaj ponownie",
+  "gdzie": "Co nowego"
+ },
+ {
+  "k": "Szukam w oficjalnych kanałach…",
+  "gdzie": "Co nowego"
+ },
+ {
+  "k": "Telefon jednorazowo pobierze słowniki, około 30 MB na język. Potem tłumaczy sam, bez wysyłania tekstów.",
+  "gdzie": "Co nowego"
+ },
+ {
+  "k": "Tłumacz tytuły",
+  "gdzie": "Co nowego"
+ },
+ {
+  "k": "W ostatnich 30 dniach nic takiego się nie pojawiło.",
+  "gdzie": "Co nowego"
+ },
+ {
+  "k": "Więcej o {kto}",
+  "gdzie": "Co nowego"
+ },
+ {
+  "k": "Wszystko",
+  "gdzie": "Co nowego"
+ },
+ {
+  "k": "Zapowiedzi",
+  "gdzie": "Co nowego"
+ },
+ {
+  "k": "Zapowiedź",
+  "gdzie": "Co nowego"
+ },
+ {
+  "k": "Zobacz w {serwis}",
+  "gdzie": "Co nowego"
+ },
+ {
+  "k": "dzisiaj",
+  "gdzie": "Co nowego"
+ },
+ {
+  "k": "wczoraj",
+  "gdzie": "Co nowego"
+ },
+ {
+  "k": "{n} dni temu",
+  "gdzie": "Co nowego"
+ },
+ {
+  "k": "Byli",
+  "gdzie": "Lista artystów"
+ },
+ {
+  "k": "Rok założenia",
+  "gdzie": "Lista artystów"
+ },
+ {
+  "k": "Rok {rok}",
+  "gdzie": "Lista artystów"
+ },
+ {
+  "k": "Siedziba",
+  "gdzie": "Lista artystów"
+ },
+ {
+  "k": "Są teraz",
+  "gdzie": "Lista artystów"
+ },
+ {
+  "k": "Założyciel",
+  "gdzie": "Lista artystów"
+ },
+ {
+  "k": "Nie udało się połączyć z YouTube. Sprawdź internet.",
+  "gdzie": "Okno teledysku"
+ },
+ {
+  "k": "Otwórz w YouTube",
+  "gdzie": "Okno teledysku"
+ },
+ {
+  "k": "Spróbuj ponownie",
+  "gdzie": "Okno teledysku"
+ },
+ {
+  "k": "Tego teledysku nie da się tu odtworzyć.",
+  "gdzie": "Okno teledysku"
+ },
+ {
+  "k": "Zatrzymaj piosenkę",
+  "gdzie": "Okno teledysku, Płyta z agencjami (Winyl)"
+ },
+ {
+  "k": "Agencja",
+  "gdzie": "Płyta z agencjami (Winyl)"
+ },
+ {
+  "k": "Zagraj piosenkę",
+  "gdzie": "Płyta z agencjami (Winyl)"
+ },
+ {
+  "k": "Zakręć płytą albo stuknij nazwę",
+  "gdzie": "Płyta z agencjami (Winyl)"
+ },
+ {
+  "k": "Nie ma tu jeszcze „{tekst}”.",
+  "gdzie": "Szukaj"
+ },
+ {
+  "k": "Zespół, osoba, agencja",
+  "gdzie": "Szukaj"
+ },
+ {
+  "k": "agencja",
+  "gdzie": "Szukaj"
+ },
+ {
+  "k": "wytwórnia",
+  "gdzie": "Szukaj"
+ },
+ {
+  "k": "Arena",
+  "gdzie": "Ustawienia"
+ },
+ {
+  "k": "Dźwięk płyty",
+  "gdzie": "Ustawienia"
+ },
+ {
+  "k": "Interfejs",
+  "gdzie": "Ustawienia"
+ },
+ {
+  "k": "Kręcisz płytą na dole i wybierasz agencję albo rok.",
+  "gdzie": "Ustawienia"
+ },
+ {
+  "k": "Lata, składy i ciekawostki pochodzą głównie z Wikipedii, stan na grudzień 2026. Aplikacja nie jest związana z żadną agencją ani wytwórnią. Teledyski odtwarza YouTube.",
+  "gdzie": "Ustawienia"
+ },
+ {
+  "k": "Latasz nad halą pełną światełek i przybliżasz palcami.",
+  "gdzie": "Ustawienia"
+ },
+ {
+  "k": "Licencje programów i krojów",
+  "gdzie": "Ustawienia"
+ },
+ {
+  "k": "Polityka prywatności Google",
+  "gdzie": "Ustawienia"
+ },
+ {
+  "k": "Skrecz przy kręceniu. Szybkie machnięcie na ekranie artysty włącza jego teledysk.",
+  "gdzie": "Ustawienia"
+ },
+ {
+  "k": "Warunki korzystania z YouTube",
+  "gdzie": "Ustawienia"
+ },
+ {
+  "k": "Winyl",
+  "gdzie": "Ustawienia"
+ },
+ {
+  "k": "1 artysta",
+  "gdzie": "W całej aplikacji"
+ },
+ {
+  "k": "Agencje",
+  "gdzie": "W całej aplikacji"
+ },
+ {
+  "k": "Droga na scenę",
+  "gdzie": "W całej aplikacji"
+ },
+ {
+  "k": "Filmy i seriale",
+  "gdzie": "W całej aplikacji"
+ },
+ {
+  "k": "Fot. {autor}, {licencja}, przycięte",
+  "gdzie": "W całej aplikacji"
+ },
+ {
+  "k": "Informacje o agencji",
+  "gdzie": "W całej aplikacji"
+ },
+ {
+  "k": "Informacje o wytwórni",
+  "gdzie": "W całej aplikacji"
+ },
+ {
+  "k": "K-POP",
+  "gdzie": "W całej aplikacji"
+ },
+ {
+  "k": "Kariera solowa",
+  "gdzie": "W całej aplikacji"
+ },
+ {
+  "k": "Mało kto wie",
+  "gdzie": "W całej aplikacji"
+ },
+ {
+  "k": "Nie udało się otworzyć strony {adres}",
+  "gdzie": "W całej aplikacji"
+ },
+ {
+  "k": "Osiągnięcia",
+  "gdzie": "W całej aplikacji"
+ },
+ {
+  "k": "POP",
+  "gdzie": "W całej aplikacji"
+ },
+ {
+  "k": "Pod górkę",
+  "gdzie": "W całej aplikacji"
+ },
+ {
+  "k": "Supermoc",
+  "gdzie": "W całej aplikacji"
+ },
+ {
+  "k": "Szukaj najnowszych informacji",
+  "gdzie": "W całej aplikacji"
+ },
+ {
+  "k": "W sieci",
+  "gdzie": "W całej aplikacji"
+ },
+ {
+  "k": "Wytwórnie",
+  "gdzie": "W całej aplikacji"
+ },
+ {
+  "k": "Własna muzyka",
+  "gdzie": "W całej aplikacji"
+ },
+ {
+  "k": "Zdjęcia i loga pochodzą z Wikimedia Commons. Zostały przycięte i zmniejszone. Loga są znakami towarowymi swoich właścicieli. Stuknij pozycję, aby zobaczyć oryginał i warunki licencji.",
+  "gdzie": "W całej aplikacji"
+ },
+ {
+  "k": "Zdjęcie: {kto}",
+  "gdzie": "W całej aplikacji"
+ },
+ {
+  "k": "Zmarł {data}.",
+  "gdzie": "W całej aplikacji"
+ },
+ {
+  "k": "Zmarła {data}.",
+  "gdzie": "W całej aplikacji"
+ },
+ {
+  "k": "Zmień świat",
+  "gdzie": "W całej aplikacji"
+ },
+ {
+  "k": "zapowiedź",
+  "gdzie": "W całej aplikacji"
+ },
+ {
+  "k": "{n} artystów",
+  "gdzie": "W całej aplikacji"
+ },
+ {
+  "k": "Źródło: {strona}",
+  "gdzie": "W całej aplikacji"
+ },
+ {
+  "k": "od {rok}",
+  "gdzie": "W całej aplikacji, Płyta z agencjami (Winyl)"
+ },
+ {
+  "k": "Autorzy zdjęć",
+  "gdzie": "W całej aplikacji, Ustawienia"
+ }
+]
