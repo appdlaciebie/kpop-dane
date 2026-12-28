@@ -14,6 +14,10 @@ To nieoficjalny projekt, niezwiązany z wytwórniami ani artystami.
 ## Nowości
 
 - `robocze/kandydaci.json`: filmy znalezione codziennie przez `skrypty/zbieraj.py`. Materiał do przeglądu, aplikacja go nie czyta.
-- `zatwierdzone.json`: wpisy zatwierdzone ręcznie. `skrypty/publikuj.py` wstawia je do folderu `v1`.
-- Po podmianie `v1/dane.json` uruchom `python3 skrypty/publikuj.py`, żeby zatwierdzone wpisy nie zniknęły.
+- `zatwierdzone.json`: wpisy zatwierdzone ręcznie.
+- `poprawki.json`: teksty poprawione ręcznie, klucz i nowa treść. Listę kluczy daje `skrypty/teksty.py`.
+- `napisy.json`: napisy z kodu aplikacji, które można podmienić (pole `napisy` w `v1/dane.json`).
+- `baza/`: ostatnia paczka danych bez zatwierdzonych wpisów i poprawek. Nie zmieniaj ręcznie.
+- `skrypty/publikuj.py` składa `v1` z bazy, zatwierdzonych wpisów i poprawek.
+- Po podmianie `v1/dane.json` uruchom `python3 skrypty/publikuj.py`, żeby zatwierdzone wpisy i poprawki nie zniknęły.
 - Testy: `python3 testy/test_skrypty.py`

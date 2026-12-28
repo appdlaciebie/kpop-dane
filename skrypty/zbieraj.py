@@ -117,18 +117,30 @@ def collect(data, old, now, get=fetch):
     return items, len(jobs), sum(r is None for r in results)
 
 
-def show(items, since):
+def worlds(data):
+    """Świat każdego wpisu. Artysta z choć jedną wytwórnią k-popową liczy się jako k-pop."""
+    out = {g['id']: g['world'] for g in data['agencies']}
+    for a in data['artists']:
+        mine = {out.get(s['a']) for s in a['stints']}
+        out[a['id']] = 'pop' if 'pop' in mine and 'kpop' not in mine else 'kpop'
+    return out
+
+
+def show(items, since, world):
     new = [x for x in items if x['znaleziono'] > since]
     print(len(new), 'nowych (id|data|artysta lub wytwórnia|rodzaj|tytuł)')
-    for x in new:
-        print('|'.join((x['id'], x['data'], x['kto'], x['rodzaj'], x['tytul'][:110])))
+    for name in ('kpop', 'pop'):
+        part = [x for x in new if world.get(x['kto'], 'kpop') == name]
+        print(f'== {name}: {len(part)}')
+        for x in part:
+            print('|'.join((x['id'], x['data'], x['kto'], x['rodzaj'], x['tytul'][:110])))
 
 
 def main():
     old = json.loads(OUT.read_text()) if OUT.exists() else []
-    if sys.argv[1:2] == ['--lista']:
-        return show(old, sys.argv[2] if len(sys.argv) > 2 else '')
     data = json.loads((R / 'v1/dane.json').read_text())
+    if sys.argv[1:2] == ['--lista']:
+        return show(old, sys.argv[2] if len(sys.argv) > 2 else '', worlds(data))
     items, total, failed = collect(data, old, datetime.now(timezone.utc))
     print(f'{total} kanałów, {failed} nie odpowiedziało, {len(items)} filmów na liście')
     if total and failed > total / 2:

@@ -2,17 +2,20 @@ import hashlib, json, pathlib, sys, tempfile, unittest
 from datetime import datetime, timezone
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / 'skrypty'))
-import publikuj, zbieraj
+import publikuj, teksty, zbieraj
 
 NOW = datetime(2026, 12, 28, 6, tzinfo=timezone.utc)
 UC = 'https://www.youtube.com/channel/UC' + 'a' * 22
 
 
 def data():
-    return dict(version=202612272114, agencies=[dict(id='jyp', name='JYP', links=[dict(t='yt', u=UC[:-1] + 'b')])],
+    return dict(version=202612272114, agencies=[dict(id='jyp', name='JYP', about='Agencja', links=[dict(t='yt', u=UC[:-1] + 'b')])],
                 artists=[dict(id='sk', name='Stray Kids', hangul='스트레이 키즈', links=[dict(t='yt', u=UC)],
-                              stints=[dict(a='jyp')], achievements=['Stare'],
-                              facts=[dict(text='Znany fakt', source='https://a.pl/x')])])
+                              stints=[{'a': 'jyp', 'from': 2018, 'to': None}], achievements=['Stare'],
+                              facts=[dict(text='Znany fakt', source='https://a.pl/x')], kind='zespół',
+                              about='Opis', members=[
+                                  dict(name='Han', left=dict(year=2020, text='Śmierć samobójcza.', source='https://a.pl/z')),
+                                  dict(name='Felix', solo=dict(music=[[2024, 'Utwór', 'singiel']], screen=[]))])])
 
 
 def feed(*entries):
@@ -36,6 +39,12 @@ class Collect(unittest.TestCase):
         self.assertEqual({x['id']: x['kto'] for x in items}, {'aaaaaaaaaaa': 'sk', 'ccccccccccc': 'sk', 'ddddddddddd': 'jyp'})
         again, _, failed = zbieraj.collect(data(), items, NOW, lambda u: b'<zepsute')
         self.assertEqual((again, failed), (items, 2))
+
+
+    def test_worlds(self):
+        d = dict(agencies=[dict(id='jyp', world='kpop'), dict(id='rca', world='pop')], artists=[
+            dict(id='a', stints=[dict(a='rca')]), dict(id='b', stints=[dict(a='rca'), dict(a='jyp')]), dict(id='c', stints=[dict(a='Inna')])])
+        self.assertEqual(zbieraj.worlds(d), dict(jyp='kpop', rca='pop', a='pop', b='kpop', c='kpop'))
 
 
 class Publish(unittest.TestCase):
@@ -94,6 +103,49 @@ class Publish(unittest.TestCase):
         self.reset()
         self.go()
         self.assertEqual(len(self.load('dane.json')['artists'][0]['facts']), 2)
+
+    def fix(self, key, new, status='tak'):
+        return dict(klucz=key, nowe=new, status=status)
+
+    def key(self, label, who=''):
+        return next(s.key for s in teksty.slots(data())[1][3] if (s.label, s.who) == (label, who))
+
+    def test_text_fixes(self):
+        old = self.load('dane.json')
+        fact = self.key('Ciekawostka')
+        docs = dict(a=self.fix('artists/sk/about', 'Lepszy opis'), b=self.fix('artists/sk/members/Felix/name', 'Lee Felix'),
+                    c=self.fix('artists/sk/members/Felix/profile/path', 'Droga'), d=self.fix(fact, ''),
+                    e=self.fix(self.key('Muzyka solo 2024', 'Felix'), 'Nowy tytuł'), f=self.fix(self.key('Osiągnięcie'), 'Lepsze'))
+        self.assertEqual(self.go(**docs)['bledy'], {})
+        a = self.load('dane.json')['artists'][0]
+        self.assertEqual((a['about'], a['facts'], a['achievements']), ('Lepszy opis', [], ['Lepsze']))
+        self.assertEqual(a['members'][1], dict(name='Lee Felix', profile=dict(path='Droga'),
+                                               solo=dict(music=[[2024, 'Nowy tytuł', 'singiel']], screen=[])))
+        self.assertIn('Stray Kids', self.load('wersja.json')['changes'][0])
+        # Powtórka niczego nie zmienia, nowa paczka zachowuje poprawki, cofnięcie wraca do oryginału.
+        raw = (self.r / 'v1/dane.json').read_text()
+        self.go(**docs)
+        self.assertEqual((self.r / 'v1/dane.json').read_text(), raw)
+        self.reset()
+        self.go()
+        self.assertEqual(self.load('dane.json')['artists'][0], a)
+        self.go(**{i: {**d, 'status': 'cofnij'} for i, d in docs.items()})
+        self.assertEqual(self.load('dane.json')['artists'], old['artists'])
+
+    def test_text_fix_errors(self):
+        (self.r / 'napisy.json').write_text(json.dumps([dict(k='{n} dni temu', gdzie='x'), dict(k='Wróć', gdzie='x')]))
+        out = self.go(a=self.fix('artists/sk/name', ' '), b=self.fix('artists/sk/members/Han/left/text', 'Odszedł.'),
+                      c=self.fix('artists/brak/about', 'X'), d=self.fix('napisy/{n} dni temu', 'dawno'),
+                      e=self.fix('napisy/Wróć', 'Cofnij'))
+        self.assertEqual((out['ids'], set(out['bledy'])), (['e'], set('abcd')))
+        self.assertEqual(self.load('dane.json')['napisy'], {'Wróć': 'Cofnij'})
+        self.assertEqual(json.loads((self.r / 'poprawki.json').read_text()), {'napisy/Wróć': 'Cofnij'})
+
+    def test_export_shows_current_text_under_stable_key(self):
+        self.go(a=self.fact, b=self.fix(self.key('Ciekawostka'), 'Po zmianie'))
+        rows = teksty.export(publikuj.approved_data(self.r), publikuj.load(self.r / 'poprawki.json', {}), [])
+        facts = [(t[0] == self.key('Ciekawostka'), t[3]) for t in rows[1]['t'] if t[2] == 'Ciekawostka']
+        self.assertEqual(facts, [(True, 'Po zmianie'), (False, 'Nowy fakt')])
 
     def test_bad_items_are_reported(self):
         out = self.go(a={**self.fact, 'url': 'javascript:alert(1)'}, b={**self.fact, 'kto': 'nikt'}, c={**self.news, 'data': 'jutro'})
