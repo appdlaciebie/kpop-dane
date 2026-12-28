@@ -1,5 +1,5 @@
 {
- "version": 202612280619,
+ "version": 202612280629,
  "agencies": [
   {
    "id": "hybe",
@@ -4912,7 +4912,12 @@
      "note": "KOZ"
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Nagrali piosenki do dwóch internetowych komiksów: koszykarskiego „Garbage Time” i szkolnego „Odd Girl Out”.",
+     "source": "https://en.wikipedia.org/wiki/BoyNextDoor"
+    }
+   ],
    "achievements": [
     "Minialbum „Why..” wprowadził ich na amerykańską listę Billboard 200."
    ],
@@ -6374,7 +6379,12 @@
      "note": "Pledis, w HYBE od 2020"
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Na siódme urodziny zespołu w 2019 wpłacili pieniądze na operacje wszczepienia implantów słuchowych i rehabilitację dla dzieci.",
+     "source": "https://en.wikipedia.org/wiki/NU'EST"
+    }
+   ],
    "achievements": [
     "Po programie Produce 101 ich stare piosenki wróciły na szczyt koreańskich list."
    ],
@@ -12494,7 +12504,12 @@
      "to": null
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Jako pierwszy girlsband k-popowy trafiły debiutancką piosenką na listę Billboard World Digital Songs. „Happiness” zajęło tam czwarte miejsce.",
+     "source": "https://en.wikipedia.org/wiki/Red_Velvet_(group)"
+    }
+   ],
    "achievements": [
     "Najlepszy zespół żeński na MAMA 2017.",
     "Koreańska Nagroda Muzyczna za najlepszą piosenkę popową w 2018."
@@ -14606,7 +14621,12 @@
      "to": null
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Ich debiutancki singiel „Get a Guitar” sprzedał się w ponad milionie egzemplarzy w pierwszym tygodniu.",
+     "source": "https://en.wikipedia.org/wiki/Riize"
+    }
+   ],
    "achievements": [
     "Nowy Artysta Roku na Circle Chart i Seoul Music Awards."
    ],
@@ -15069,7 +15089,12 @@
      "to": null
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Pierwszą nagrodę w programie muzycznym zdobyły za „The Chase” zaledwie 15 dni po debiucie.",
+     "source": "https://en.wikipedia.org/wiki/Hearts2Hearts"
+    }
+   ],
    "achievements": [
     "Pierwszy numer jeden w Korei dzięki fragmentowi mówionemu, który stał się viralem."
    ],
@@ -19659,7 +19684,12 @@
      "note": "razem z Sony Music Japan"
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "„Make You Happy” zebrało w Japonii 100 milionów odtworzeń w 15 tygodni, zanim zespół oficjalnie zadebiutował.",
+     "source": "https://en.wikipedia.org/wiki/NiziU"
+    }
+   ],
    "achievements": [
     "312 tysięcy egzemplarzy „Step and a Step” w tydzień, 1. miejsce w Japonii."
    ],
@@ -20466,7 +20496,12 @@
      "to": null
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Nazwa to trik na deskorolce, w którym deska obraca się w powietrzu.",
+     "source": "https://en.wikipedia.org/wiki/KickFlip"
+    }
+   ],
    "achievements": [
     "Pierwsza wygrana w programie muzycznym z „My First Love Song”."
    ],
@@ -25873,7 +25908,12 @@
      "note": "razem z YH Entertainment"
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Dwie części zespołu nagrały na święta 2015 „All I Want for Christmas Is You” Mariah Carey, zanim cały zespół zadebiutował.",
+     "source": "https://en.wikipedia.org/wiki/WJSN"
+    }
+   ],
    "achievements": [
     "Pierwsza wygrana w programie muzycznym z „Save Me, Save You”."
    ],
@@ -27521,7 +27561,10 @@
      "source": "https://en.wikipedia.org/wiki/Highlight_(band)"
     }
    ],
-   "achievements": [],
+   "achievements": [
+    "Nagroda dla najlepszych debiutantów na Seoul Music Awards 2010, jeszcze jako BEAST.",
+    "Pierwsza wygrana w programie muzycznym w marcu 2010 za „Shock”."
+   ],
    "source": "https://en.wikipedia.org/wiki/Highlight_(band)",
    "video": {
     "id": "gwiWRDnW5zw",
@@ -30045,8 +30088,15 @@
      "to": null
     }
    ],
-   "facts": [],
-   "achievements": [],
+   "facts": [
+    {
+     "text": "W maju 2025 zagrały w Tokio swój pierwszy samodzielny koncert dla fanów w Japonii, zatytułowany „Blooming Picnic”.",
+     "source": "https://en.wikipedia.org/wiki/Lightsum"
+    }
+   ],
+   "achievements": [
+    "Nagroda Next Wave Icon na Genie Music Awards 2022."
+   ],
    "source": "https://en.wikipedia.org/wiki/Lightsum",
    "video": {
     "id": "y5WZ2htfiZU",
@@ -30160,8 +30210,16 @@
      "to": null
     }
    ],
-   "facts": [],
-   "achievements": [],
+   "facts": [
+    {
+     "text": "Ich „Rainy Day” to nowa wersja hitu zespołu BEAST, starszych kolegów z Cube. Produkcją zajął się Hui z PENTAGON.",
+     "source": "https://en.wikipedia.org/wiki/Nowz"
+    }
+   ],
+   "achievements": [
+    "Nagroda dla debiutantów na Korea Grand Music Awards 2024.",
+    "Minialbum „Ignition” na 3. miejscu koreańskiej listy płyt."
+   ],
    "source": "https://en.wikipedia.org/wiki/Nowz",
    "video": {
     "id": "U-o6bmvH7R4",
@@ -30841,8 +30899,16 @@
      "to": null
     }
    ],
-   "facts": [],
-   "achievements": [],
+   "facts": [
+    {
+     "text": "Nazwa łączy „x”, czyli współrzędne na mapie, i „hiker”, czyli wędrowiec. To chłopaki, którzy podróżują przez czas i przestrzeń.",
+     "source": "https://en.wikipedia.org/wiki/Xikers"
+    }
+   ],
+   "achievements": [
+    "Ponad 100 tysięcy sprzedanych płyt w pierwszym tygodniu od debiutu w 2023.",
+    "„House of Tricky: Wrecking the House” to już 320 tysięcy płyt w pierwszym tygodniu."
+   ],
    "source": "https://en.wikipedia.org/wiki/Xikers",
    "video": {
     "id": "HefrSFeMyPs",
@@ -31210,7 +31276,10 @@
      "source": "https://en.wikipedia.org/wiki/Meovv"
     }
    ],
-   "achievements": [],
+   "achievements": [
+    "Pierwsza wygrana w programie muzycznym w maju 2025 za „Hands Up”.",
+    "Nagroda za najlepszy teledysk na Asia Artist Awards 2025, również za „Hands Up”."
+   ],
    "source": "https://en.wikipedia.org/wiki/Meovv",
    "video": {
     "id": "jpLHg-AsQV0",
@@ -32524,8 +32593,15 @@
      "to": 2025
     }
    ],
-   "facts": [],
-   "achievements": [],
+   "facts": [
+    {
+     "text": "Fiolet w nazwie powstaje z mieszania kolorów, tak jak zespół z różnych osobowości. „Kiss” oznacza miłość.",
+     "source": "https://en.wikipedia.org/wiki/Purple_Kiss"
+    }
+   ],
+   "achievements": [
+    "Album w pierwszej dziesiątce iTunes w 16 krajach i regionach, w tym w USA."
+   ],
    "source": "https://en.wikipedia.org/wiki/Purple_Kiss",
    "video": {
     "id": "8Lyf6PipuIg",
@@ -34559,8 +34635,16 @@
      "to": null
     }
    ],
-   "facts": [],
-   "achievements": [],
+   "facts": [
+    {
+     "text": "„Fall in Love Again” weszło w 2023 na listę piosenek najczęściej granych w amerykańskim radiu. Wcześniej udało się to tylko trzem k-popowym boysbandom.",
+     "source": "https://en.wikipedia.org/wiki/P1Harmony"
+    }
+   ],
+   "achievements": [
+    "Pierwsza wygrana w programie muzycznym w lutym 2024 za „Killin' It”.",
+    "Ponad 440 tysięcy sprzedanych egzemplarzy „Duh!” w pierwszym tygodniu."
+   ],
    "source": "https://en.wikipedia.org/wiki/P1Harmony",
    "video": {
     "id": "FlNxa-XD11U",
@@ -36196,7 +36280,12 @@
      "to": null
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Ich pierwsza oryginalna japońska piosenka, „Brand New Days”, otwierała anime „Rilu Rilu Fairilu”.",
+     "source": "https://en.wikipedia.org/wiki/Apink"
+    }
+   ],
    "achievements": [
     "Debiut Roku na pierwszej gali Gaon Chart Awards."
    ],
@@ -36532,7 +36621,12 @@
      "to": null
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Pierwszy raz za granicą wystąpili w Makau, na gali Asian Film Awards w 2018.",
+     "source": "https://en.wikipedia.org/wiki/The_Boyz_(South_Korean_band)"
+    }
+   ],
    "achievements": [
     "Najlepszy Nowy Artysta na Melon Music Awards 2018."
    ],
@@ -36664,7 +36758,9 @@
      "source": "https://en.wikipedia.org/wiki/ATBO"
     }
    ],
-   "achievements": [],
+   "achievements": [
+    "Tytuł debiutantów roku w kategorii muzycznej na Asia Model Awards 2022."
+   ],
    "source": "https://en.wikipedia.org/wiki/ATBO",
    "video": {
     "id": "-I0Yj7NLxu0",
@@ -36879,8 +36975,15 @@
      "note": "wytwórnia ABD"
     }
    ],
-   "facts": [],
-   "achievements": [],
+   "facts": [
+    {
+     "text": "Nazwa pochodzi od zwrotu „Tune the Tide”, czyli „nastroić falę”. Chodzi o połączenie różnych stylów członkiń w jeden.",
+     "source": "https://en.wikipedia.org/wiki/Tuide"
+    }
+   ],
+   "achievements": [
+    "Nagroda MAMA 2026 dla najlepszych debiutantek."
+   ],
    "source": "https://en.wikipedia.org/wiki/Tuide",
    "video": {
     "id": "46h0LvDHgIs",
@@ -37356,8 +37459,15 @@
      "note": "Jconic, Japonia"
     }
    ],
-   "facts": [],
-   "achievements": [],
+   "facts": [
+    {
+     "text": "Nazwa to po japońsku „niebieski płomień”, bo właśnie niebieski ogień jest najgorętszy. Fani to „aoring”.",
+     "source": "https://en.wikipedia.org/wiki/Aoen"
+    }
+   ],
+   "achievements": [
+    "Debiutancki singiel „The Blue Sun” na 3. miejscu japońskiej listy Oricon i ze statusem złotej płyty."
+   ],
    "source": "https://en.wikipedia.org/wiki/Aoen",
    "video": {
     "id": "oDQsY_0JGUo",
@@ -37472,8 +37582,15 @@
      "note": "razem z HYBE"
     }
    ],
-   "facts": [],
-   "achievements": [],
+   "facts": [
+    {
+     "text": "„Saint” ma oznaczać muzykalność i charyzmę, a „Satine” delikatność. Przed ogłoszeniem nazwy zespół określano słowem „Prelude”.",
+     "source": "https://en.wikipedia.org/wiki/Saint_Satine"
+    }
+   ],
+   "achievements": [
+    "Skład wyłoniły dwa międzynarodowe programy: „Dream Academy” i „World Scout: The Final Piece”."
+   ],
    "source": "https://en.wikipedia.org/wiki/Saint_Satine",
    "video": {
     "id": "GJN6J-jqBA0",
@@ -37620,7 +37737,12 @@
      "note": "TRU Records, HYBE Latin America"
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "„Kawasaki” zaśpiewali na żywo po raz pierwszy na gali Lo Nuestro 2026, na której mieli nominację dla debiutantów. Remiks nagrali z &TEAM.",
+     "source": "https://en.wikipedia.org/wiki/Santos_Bravos"
+    }
+   ],
    "achievements": [
     "Pierwsze wejście na listę Billboardu z EP „Dual”."
    ],
@@ -38264,7 +38386,12 @@
      "note": "Pledis, zanim kupiło je HYBE"
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Pomysł na „Bang!” z werblami podsunął liderce Kahi amerykański film „Drumline” o orkiestrze marszowej.",
+     "source": "https://en.wikipedia.org/wiki/After_School_(group)"
+    }
+   ],
    "achievements": [
     "Piąte miejsce na liście 10 najlepszych girlsbandów dekady według Billboardu z 2017."
    ],
@@ -38709,8 +38836,15 @@
      "note": "Pledis, zanim kupiło je HYBE"
     }
    ],
-   "facts": [],
-   "achievements": [],
+   "facts": [
+    {
+     "text": "Przed debiutem jako Pledis Girlz przez kilka miesięcy 2016 roku dawały koncerty co tydzień.",
+     "source": "https://en.wikipedia.org/wiki/Pristin"
+    }
+   ],
+   "achievements": [
+    "Nagroda MAMA 2017 dla najlepszego debiutującego girlsbandu."
+   ],
    "source": "https://en.wikipedia.org/wiki/Pristin",
    "video": {
     "id": "nda804W1ze8",
@@ -41185,7 +41319,12 @@
      "to": 2023
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Zespół to pierwsza część większego projektu SM o nazwie Girls On Top, czyli „dziewczyny na szczycie”.",
+     "source": "https://en.wikipedia.org/wiki/Got_the_Beat"
+    }
+   ],
    "achievements": [
     "Pierwsza wygrana w programie muzycznym z „Step Back”."
    ],
@@ -41404,7 +41543,12 @@
      "to": 2019
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Brian zgłosił się na przesłuchanie do SM, kiedy chodził jeszcze do liceum w New Jersey.",
+     "source": "https://en.wikipedia.org/wiki/Fly_to_the_Sky"
+    }
+   ],
    "achievements": [
     "Najlepszy Nowy Artysta w 2000."
    ],
@@ -41683,8 +41827,15 @@
      "to": 2010
     }
    ],
-   "facts": [],
-   "achievements": [],
+   "facts": [
+    {
+     "text": "Na początku każda miała przed imieniem dodatkowe słowo, tak jak członkowie TVXQ.",
+     "source": "https://en.wikipedia.org/wiki/The_Grace_(group)"
+    }
+   ],
+   "achievements": [
+    "„One More Time, OK?” na szczycie M Countdown i Inkigayo oraz nagroda za najlepszą muzykę taneczną na gali MAMA 2007."
+   ],
    "source": "https://en.wikipedia.org/wiki/The_Grace_(group)",
    "photo": {
     "file": "",
@@ -41809,7 +41960,12 @@
      "to": null
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Układ do „Move” stworzyła Japonka Koharu Sugawara. Tańczyło go tylu fanów i gwiazd, że w Korei mówiono o „chorobie Move”.",
+     "source": "https://en.wikipedia.org/wiki/Taemin"
+    }
+   ],
    "achievements": [
     "Pierwszy koreański solista na festiwalu Coachella, w 2026."
    ],
@@ -42641,7 +42797,12 @@
      "note": "razem z Big Hit do 2014"
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Na japońskiej płycie zaśpiewali „Close Your Eyes”, wielką balladę Kena Hirai.",
+     "source": "https://en.wikipedia.org/wiki/2AM_(group)"
+    }
+   ],
    "achievements": [
     "Album „I Was Wrong” na 1. miejscu w Korei."
    ],
@@ -42846,7 +43007,10 @@
      "source": "https://en.wikipedia.org/wiki/Girlset"
     }
    ],
-   "achievements": [],
+   "achievements": [
+    "Teledysk do „Tweak” na 1. miejscu światowych trendów muzycznych YouTube'a.",
+    "Pięć stadionowych występów przed koncertami TWICE w 2024."
+   ],
    "source": "https://en.wikipedia.org/wiki/Girlset",
    "video": {
     "id": "l0JG-eCof1o",
@@ -42981,8 +43145,15 @@
      "note": "Eden Entertainment"
     }
    ],
-   "facts": [],
-   "achievements": [],
+   "facts": [
+    {
+     "text": "Park Jin-young z JYP nazwał ich swoją „grupą siostrzeńców”, a wytwórnia mówi o nich „kuzyni Stray Kids”.",
+     "source": "https://en.wikipedia.org/wiki/All(H)Ours"
+    }
+   ],
+   "achievements": [
+    "Pięć minialbumów w pierwszej dziesiątce koreańskiej listy płyt."
+   ],
    "source": "https://en.wikipedia.org/wiki/All(H)Ours",
    "video": {
     "id": "kUzw3ox7t1Y",
@@ -43048,7 +43219,9 @@
      "source": "https://en.wikipedia.org/wiki/Dodree"
     }
    ],
-   "achievements": [],
+   "achievements": [
+    "Wspólny projekt z Narodowym Muzeum Korei, w którym nakręciły zapowiedź debiutu."
+   ],
    "source": "https://en.wikipedia.org/wiki/Dodree",
    "video": {
     "id": "PqWApYzlfrU",
@@ -43156,8 +43329,15 @@
      "note": "Onecead, wspólnie z CJ ENM i Tencent Music"
     }
    ],
-   "facts": [],
-   "achievements": [],
+   "facts": [
+    {
+     "text": "Pierwszą trasę koncertową dla fanów ogłosili jeszcze przed wydaniem pierwszego minialbumu. W planie były Osaka, Jokohama, Seul i Makau.",
+     "source": "https://en.wikipedia.org/wiki/Modyssey"
+    }
+   ],
+   "achievements": [
+    "Nagroda Global Rookie dla debiutantów na Seoul Music Awards 2026."
+   ],
    "source": "https://en.wikipedia.org/wiki/Modyssey",
    "video": {
     "id": "kK4kGeB5mQs",
@@ -43258,8 +43438,15 @@
      "note": "Innit Entertainment"
     }
    ],
-   "facts": [],
-   "achievements": [],
+   "facts": [
+    {
+     "text": "Nazwa ma przypominać, że zwykły dzień może być tak wyjątkowy jak urodziny.",
+     "source": "https://en.wikipedia.org/wiki/Ourbirthday"
+    }
+   ],
+   "achievements": [
+    "Debiutancki singiel „Our Birthday” na 6. miejscu koreańskiej listy płyt i ponad 120 tysięcy sprzedanych egzemplarzy."
+   ],
    "source": "https://en.wikipedia.org/wiki/Ourbirthday",
    "video": {
     "id": "f5W2rZ1FdBQ",
@@ -43379,8 +43566,16 @@
      "note": "JYP China, razem z Tencent Music"
     }
    ],
-   "facts": [],
-   "achievements": [],
+   "facts": [
+    {
+     "text": "„WW” zajęło trzecie miejsce na liście Billboard Hot Trending Songs. Żaden chiński boysband nie był tam wcześniej.",
+     "source": "https://en.wikipedia.org/wiki/Boy_Story"
+    }
+   ],
+   "achievements": [
+    "Zespół wschodzący roku na Weibo Music Awards 2022.",
+    "Trzy koncerty online obejrzało łącznie 5 milionów widzów."
+   ],
    "source": "https://en.wikipedia.org/wiki/Boy_Story",
    "video": {
     "id": "6WAFxP3mxYc",
@@ -43548,8 +43743,15 @@
      "to": null
     }
    ],
-   "facts": [],
-   "achievements": [],
+   "facts": [
+    {
+     "text": "Ich „New Look” to nowa wersja przeboju Namie Amuro, jednej z największych gwiazd japońskiego popu.",
+     "source": "https://en.wikipedia.org/wiki/MiSaMo"
+    }
+   ],
+   "achievements": [
+    "250 tysięcy widzów na sześciu koncertach w największych japońskich halach."
+   ],
    "source": "https://en.wikipedia.org/wiki/MiSaMo",
    "video": {
     "id": "woKq2sD8xho",
@@ -43594,7 +43796,12 @@
      "note": "dawniej Makeus"
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Z Wonder Girls jeździła po USA w trasie z Jonas Brothers. Używała tam pseudonimu Mimi.",
+     "source": "https://en.wikipedia.org/wiki/Sunmi"
+    }
+   ],
    "achievements": [
     "„Gashina” trzecia na liście najlepszych k-popowych piosenek 2017 Billboardu."
    ],
@@ -44191,7 +44398,12 @@
      "to": 2020
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Sean był wcześniej tancerzem legendarnego zespołu Seo Taiji and Boys, w którym występował także założyciel YG.",
+     "source": "https://en.wikipedia.org/wiki/Jinusean"
+    }
+   ],
    "achievements": [
     "Pierwsi hiphopowcy w Korei z ponad 700 tysiącami sprzedanych płyt."
    ],
@@ -44314,7 +44526,12 @@
      "to": 2006
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Teddy i Danny dorastali w Los Angeles i tam jako nastolatków wypatrzył ich producent współpracujący z szefem YG.",
+     "source": "https://en.wikipedia.org/wiki/1TYM"
+    }
+   ],
    "achievements": [
     "Nagroda dla nowego artysty na Golden Disc Awards."
    ],
@@ -44515,7 +44732,12 @@
      "note": "własna wytwórnia"
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Lubi węże i chciała debiutować jako „CobraHi”. Ostatecznie została przy prawdziwym imieniu.",
+     "source": "https://en.wikipedia.org/wiki/Lee_Hi"
+    }
+   ],
    "achievements": [
     "Debiutancki singiel „1, 2, 3, 4” od razu na 1. miejscu, z 667 tysiącami pobrań w tydzień."
    ],
@@ -44592,7 +44814,12 @@
      "to": null
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "W 2009 nagrał angielski singiel „Girls” z amerykańską raperką Lil' Kim.",
+     "source": "https://en.wikipedia.org/wiki/Seven_(South_Korean_singer)"
+    }
+   ],
    "achievements": [
     "Pierwszy azjatycki artysta z teledyskiem w amerykańskiej telewizji BET."
    ],
@@ -44923,8 +45150,20 @@
      "to": null
     }
    ],
-   "facts": [],
-   "achievements": [],
+   "facts": [
+    {
+     "text": "Bliźniacy Youngmin i Kwangmin jako dzieci wystąpili w ponad 300 reklamach.",
+     "source": "https://en.wikipedia.org/wiki/Boyfriend_(band)"
+    },
+    {
+     "text": "Ich „Hitomi no Melody” kończyło odcinki słynnego anime „Detektyw Conan”.",
+     "source": "https://en.wikipedia.org/wiki/Boyfriend_(band)"
+    }
+   ],
+   "achievements": [
+    "Nagrody dla najlepszych debiutantów na Golden Disc Awards i Seoul Music Awards.",
+    "Pierwszy zespół k-popowy z własnym koncertem w Portoryko."
+   ],
    "source": "https://en.wikipedia.org/wiki/Boyfriend_(band)",
    "video": {
     "id": "zd5GGvWWnzU",
@@ -45039,7 +45278,12 @@
      "to": null
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "O miejsce w składzie walczyło 33 trenujących. Miejsc miało być siedem, ale wybrano ośmiu.",
+     "source": "https://en.wikipedia.org/wiki/Idid_(group)"
+    }
+   ],
    "achievements": [
     "Pierwsza wygrana w programie muzycznym 11 dni po debiucie."
    ],
@@ -45140,8 +45384,15 @@
      "note": "razem z japońską firmą Amuse"
     }
    ],
-   "facts": [],
-   "achievements": [],
+   "facts": [
+    {
+     "text": "Nazwa po japońsku kojarzy się też z wiecznością. Sześciu z siedmiu członków walczyło wcześniej o miejsce w IDID w programie „Debut's Plan”.",
+     "source": "https://en.wikipedia.org/wiki/AEN_(group)"
+    }
+   ],
+   "achievements": [
+    "Debiut w sierpniu 2026 minialbumem nagranym od razu w dwóch językach, po koreańsku i japońsku."
+   ],
    "source": "https://en.wikipedia.org/wiki/AEN_(group)",
    "video": {
     "id": "nD8yxsZKICM",
@@ -45197,7 +45448,10 @@
      "source": "https://en.wikipedia.org/wiki/K.Will"
     }
    ],
-   "achievements": [],
+   "achievements": [
+    "Pięć wygranych z rzędu w programie „Immortal Songs 2”, co było wtedy rekordem.",
+    "„I Need You” na 1. miejscu koreańskiej listy przebojów w 2012."
+   ],
    "source": "https://en.wikipedia.org/wiki/K.Will",
    "video": {
     "id": "PdUiCJnRptk",
@@ -45264,8 +45518,15 @@
      "note": "Highline Entertainment"
     }
    ],
-   "facts": [],
-   "achievements": [],
+   "facts": [
+    {
+     "text": "Wszystkie pięć piosenek z „Love Synonym Pt.2” trafiło naraz na listę Billboard World Digital Song Sales. Zajął jedną piątą całego zestawienia.",
+     "source": "https://en.wikipedia.org/wiki/Wonho"
+    }
+   ],
+   "achievements": [
+    "Nagroda Best Musician na Asia Artist Awards 2021."
+   ],
    "source": "https://en.wikipedia.org/wiki/Wonho",
    "video": {
     "id": "aY7hdsPoRso",
@@ -45497,8 +45758,15 @@
      "to": 2024
     }
    ],
-   "facts": [],
-   "achievements": [],
+   "facts": [
+    {
+     "text": "W 2024 zaśpiewały „No More (Ma Boy)” w internetowym cyklu występów Akademii, która przyznaje nagrody Grammy.",
+     "source": "https://en.wikipedia.org/wiki/Sistar19"
+    }
+   ],
+   "achievements": [
+    "„Gone Not Around Any Longer” na 1. miejscu koreańskiej listy Billboardu w 2013."
+   ],
    "source": "https://en.wikipedia.org/wiki/Sistar19",
    "video": {
     "id": "X6XXia5B2Wg",
@@ -45689,8 +45957,15 @@
      "to": 2014
     }
    ],
-   "facts": [],
-   "achievements": [],
+   "facts": [
+    {
+     "text": "„Now” dostało w Inkigayo 11 tysięcy punktów, najwięcej, ile było można.",
+     "source": "https://en.wikipedia.org/wiki/Trouble_Maker_(duo)"
+    }
+   ],
+   "achievements": [
+    "Nagroda MAMA 2012 za najlepszą współpracę."
+   ],
    "source": "https://en.wikipedia.org/wiki/Trouble_Maker_(duo)",
    "video": {
     "id": "LVTL0eSu7GA",
@@ -45952,8 +46227,15 @@
      "to": 2018
     }
    ],
-   "facts": [],
-   "achievements": [],
+   "facts": [
+    {
+     "text": "Przy debiucie mieli własny program „Triple H Fun Agency”.",
+     "source": "https://en.wikipedia.org/wiki/Triple_H_(band)"
+    }
+   ],
+   "achievements": [
+    "„199X” w pierwszej dziesiątce listy Billboard World Albums."
+   ],
    "source": "https://en.wikipedia.org/wiki/Triple_H_(band)",
    "video": {
     "id": "b2hcCVAuM7Y",
@@ -46422,7 +46704,12 @@
      "note": "wytwórnia Seven Seasons"
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Stworzył ich raper Cho PD w projekcie szukania „koreańskiego Eminema”. Przeznaczył na to 1,4 miliona dolarów.",
+     "source": "https://en.wikipedia.org/wiki/Block_B"
+    }
+   ],
    "achievements": [
     "Siedem nominacji do Golden Disc Awards."
    ],
@@ -46503,8 +46790,15 @@
      "to": 2024
     }
    ],
-   "facts": [],
-   "achievements": [],
+   "facts": [
+    {
+     "text": "Park Jang-hyun i Park Hyun-kyu jeszcze przed debiutem zaśpiewali „Love Is...” do serialu „The Heirs”.",
+     "source": "https://en.wikipedia.org/wiki/Vromance"
+    }
+   ],
+   "achievements": [
+    "Dwa minialbumy i osiem lat wspólnego śpiewania."
+   ],
    "source": "https://en.wikipedia.org/wiki/Vromance",
    "video": {
     "id": "MICKDtMUm34",
@@ -47061,7 +47355,12 @@
      "note": "powrót na 15-lecie"
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Nazwa pochodzi od greckiego słowa „chara”, czyli „radość”.",
+     "source": "https://en.wikipedia.org/wiki/Kara_(South_Korean_group)"
+    }
+   ],
    "achievements": [
     "Pierwszy od 30 lat zagraniczny zespół żeński na szczycie japońskiej listy singli."
    ],
@@ -47470,8 +47769,15 @@
      "note": "DSP Media, razem z Beats Entertainment"
     }
    ],
-   "facts": [],
-   "achievements": [],
+   "facts": [
+    {
+     "text": "„Posse” wzięły z łaciny, w której znaczy „móc”.",
+     "source": "https://en.wikipedia.org/wiki/Young_Posse"
+    }
+   ],
+   "achievements": [
+    "Odkrycie roku na D Awards 2025."
+   ],
    "source": "https://en.wikipedia.org/wiki/Young_Posse",
    "video": {
     "id": "MbclRNm_ANY",
@@ -47895,7 +48201,12 @@
      "note": "WM, od 2026 DSP Media"
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Bilety na ich pierwszy koncert w 2016 zniknęły w trzy minuty. Żaden debiutujący zespół nie wyprzedał koncertu szybciej.",
+     "source": "https://en.wikipedia.org/wiki/Oh_My_Girl"
+    }
+   ],
    "achievements": [
     "Pierwsza wygrana w programie muzycznym z „Secret Garden”."
    ],
@@ -48010,7 +48321,9 @@
      "source": "https://en.wikipedia.org/wiki/Xlov"
     }
    ],
-   "achievements": [],
+   "achievements": [
+    "Nagroda Global Next Leader na K-World Dream Awards 2026."
+   ],
    "source": "https://en.wikipedia.org/wiki/Xlov",
    "video": {
     "id": "bgblQb-XFFY",
@@ -48533,7 +48846,12 @@
      "to": null
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "W grudniu 2021 wszyscy koreańscy członkowie poszli razem do wojska. Jesienią 2022 występowali w mundurach na scenie wojskowego festiwalu.",
+     "source": "https://en.wikipedia.org/wiki/ONF_(band)"
+    }
+   ],
    "achievements": [
     "Pierwsza wygrana w programie muzycznym z „Beautiful Beautiful”."
    ],
@@ -48942,8 +49260,15 @@
      "note": "DSP Media, w RBW od 2021"
     }
    ],
-   "facts": [],
-   "achievements": [],
+   "facts": [
+    {
+     "text": "Fani nazywają się Fineapple, co brzmi jak angielskie „pineapple”, czyli ananas.",
+     "source": "https://en.wikipedia.org/wiki/April_(girl_group)"
+    }
+   ],
+   "achievements": [
+    "Debiutantki roku na Korean Entertainment Arts Awards 2016."
+   ],
    "source": "https://en.wikipedia.org/wiki/April_(girl_group)",
    "video": {
     "id": "cO9DbwTF7rY",
@@ -49088,8 +49413,15 @@
      "note": "DSP Media"
     }
    ],
-   "facts": [],
-   "achievements": [],
+   "facts": [
+    {
+     "text": "Teledysk do ich debiutanckiej piosenki szybko obejrzano ponad 10 milionów razy.",
+     "source": "https://en.wikipedia.org/wiki/Mirae_(band)"
+    }
+   ],
+   "achievements": [
+    "Ponad 26 tysięcy płyt w pierwszym tygodniu i przydomek „superdebiutanci 2021”."
+   ],
    "source": "https://en.wikipedia.org/wiki/Mirae_(band)",
    "video": {
     "id": "a3XV7qeUnoc",
@@ -49476,7 +49808,12 @@
      "to": null
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "„Twinkle Twinkle” kończyło odcinki komediowego anime ze świata Naruto o Rocku Lee.",
+     "source": "https://en.wikipedia.org/wiki/Secret_(South_Korean_group)"
+    }
+   ],
    "achievements": [
     "„Madonna” na 1. miejscu w Korei w 2010."
    ],
@@ -49790,7 +50127,12 @@
      "to": null
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "W programie „d.o.b” przegrali walkę o debiut z tancerzami, którzy stali się potem SF9.",
+     "source": "https://en.wikipedia.org/wiki/N.Flying"
+    }
+   ],
    "achievements": [
     "„Rooftop” przez dwa tygodnie na szczycie koreańskiej listy."
    ],
@@ -50200,7 +50542,9 @@
      "source": "https://en.wikipedia.org/wiki/Cherry_Bullet"
     }
    ],
-   "achievements": [],
+   "achievements": [
+    "Kilka nagród dla debiutantek i nagród popularności w latach 2019 i 2020."
+   ],
    "source": "https://en.wikipedia.org/wiki/Cherry_Bullet",
    "video": {
     "id": "FFSHUWCDK8Q",
@@ -50363,8 +50707,15 @@
      "to": null
     }
    ],
-   "facts": [],
-   "achievements": [],
+   "facts": [
+    {
+     "text": "Pierwsza trasa po USA miała 19 koncertów w 18 stanach.",
+     "source": "https://en.wikipedia.org/wiki/Ampers%26One"
+    }
+   ],
+   "achievements": [
+    "Album „Pathfinder” z 2026 na 4. miejscu koreańskiej listy płyt."
+   ],
    "source": "https://en.wikipedia.org/wiki/Ampers%26One",
    "video": {
     "id": "sGGlsA3kfdU",
@@ -50466,8 +50817,15 @@
      "to": null
     }
    ],
-   "facts": [],
-   "achievements": [],
+   "facts": [
+    {
+     "text": "Nazwa to skrót od „Amplify Music Power”, czyli „wzmocnić siłę muzyki”.",
+     "source": "https://en.wikipedia.org/wiki/AxMxP"
+    }
+   ],
+   "achievements": [
+    "Odkrycie roku na D Awards 2026."
+   ],
    "source": "https://en.wikipedia.org/wiki/AxMxP",
    "video": {
     "id": "p1vNN9UzVvI",
@@ -50546,8 +50904,15 @@
      "to": null
     }
    ],
-   "facts": [],
-   "achievements": [],
+   "facts": [
+    {
+     "text": "Zanim zostali duetem, razem prowadzili gościnnie audycję w radiu MBC.",
+     "source": "https://en.wikipedia.org/wiki/Flare_U"
+    }
+   ],
+   "achievements": [
+    "Debiutancki minialbum na 4. miejscu koreańskiej listy płyt i ponad 180 tysięcy sprzedanych egzemplarzy."
+   ],
    "source": "https://en.wikipedia.org/wiki/Flare_U",
    "video": {
     "id": "dyxmlYXdxUs",
@@ -50663,8 +51028,15 @@
      "note": "FNC Japan"
     }
    ],
-   "facts": [],
-   "achievements": [],
+   "facts": [
+    {
+     "text": "Czterech członków pochodzi z Korei, a wokalista Shuto Fukushima z Japonii.",
+     "source": "https://en.wikipedia.org/wiki/Hi-Fi_Un%21corn"
+    }
+   ],
+   "achievements": [
+    "Singiel „Beat It Beat It” na 3. miejscu japońskiej listy Oricon."
+   ],
    "source": "https://en.wikipedia.org/wiki/Hi-Fi_Un%21corn",
    "video": {
     "id": "afpECJNOHVo",
@@ -51844,7 +52216,12 @@
      "note": "Off the Record"
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "„IZ” w nazwie wygląda jak liczba 12, czyli liczba członkiń, a „One” oznacza jedność.",
+     "source": "https://en.wikipedia.org/wiki/Iz%2AOne"
+    }
+   ],
    "achievements": [
     "Nowy Artysta Roku na Golden Disc Awards.",
     "Ponad 225 tysięcy egzemplarzy debiutanckiej płyty."
@@ -52063,7 +52440,12 @@
      "to": null
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "W 2008 zgarnęły nagrody dla najlepszych debiutantek na trzech dużych galach: MAMA, Golden Disk i Seoul Music Awards.",
+     "source": "https://en.wikipedia.org/wiki/Davichi"
+    }
+   ],
    "achievements": [
     "Siedem numerów jeden i ponad 42 miliony sprzedanych singli cyfrowych."
    ],
@@ -52270,8 +52652,15 @@
      "to": 2023
     }
    ],
-   "facts": [],
-   "achievements": [],
+   "facts": [
+    {
+     "text": "W pierwszym roku stanęli do rywalizacji zespołów w programie „Road to Kingdom”.",
+     "source": "https://en.wikipedia.org/wiki/TO1"
+    }
+   ],
+   "achievements": [
+    "Nagroda dla debiutantów na Soribada Awards 2020, jeszcze jako TOO."
+   ],
    "source": "https://en.wikipedia.org/wiki/TO1",
    "video": {
     "id": "lo3GYgwxEio",
@@ -52322,7 +52711,12 @@
      "note": "także w IZ*ONE"
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Jeszcze w IZ*ONE napisała słowa i współtworzyła muzykę do „Someday”. Zaśpiewały ją we trzy z Chaewon i Yeną.",
+     "source": "https://en.wikipedia.org/wiki/Jo_Yu-ri"
+    }
+   ],
    "achievements": [
     "Trzecie miejsce w programie Produce 48."
    ],
@@ -52684,7 +53078,12 @@
      "to": 2023
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "W 2018 przez trzy tygodnie grali na ulicach Seulu i okolic.",
+     "source": "https://en.wikipedia.org/wiki/Victon"
+    }
+   ],
    "achievements": [
     "Pierwsza wygrana w programie muzycznym z „Nostalgic Night”."
    ],
@@ -52892,7 +53291,12 @@
      "to": 2025
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "„7Days Tension” nagrały wspólnie z Davich, koreańską marką okularów i soczewek.",
+     "source": "https://en.wikipedia.org/wiki/Weeekly"
+    }
+   ],
    "achievements": [
     "Debiut Roku w plebiscycie Korean Consumer Forum."
    ],
@@ -53192,7 +53596,9 @@
      "source": "https://en.wikipedia.org/wiki/Fiestar"
     }
    ],
-   "achievements": [],
+   "achievements": [
+    "Debiutancka „Vista” i kilka nagród dla najlepszych debiutantek w 2012."
+   ],
    "source": "https://en.wikipedia.org/wiki/Fiestar",
    "video": {
     "id": "xKMT44GBaUI",
@@ -53381,8 +53787,15 @@
      "to": null
     }
    ],
-   "facts": [],
-   "achievements": [],
+   "facts": [
+    {
+     "text": "W programie „LOUD” PSY i J.Y. Park szukali osobnych zespołów dla swoich wytwórni. Drużyna PSY to właśnie TNX.",
+     "source": "https://en.wikipedia.org/wiki/TNX_(group)"
+    }
+   ],
+   "achievements": [
+    "„Love or Die” wśród 25 najlepszych piosenek k-popowych 2023 roku według Billboardu."
+   ],
    "source": "https://en.wikipedia.org/wiki/TNX_(group)",
    "video": {
     "id": "4C7xGubTL90",
@@ -53488,8 +53901,15 @@
      "to": null
     }
    ],
-   "facts": [],
-   "achievements": [],
+   "facts": [
+    {
+     "text": "Przed debiutem zapowiadano je pod nazwą P Girls.",
+     "source": "https://en.wikipedia.org/wiki/Baby_Dont_Cry"
+    }
+   ],
+   "achievements": [
+    "Ponad 26 milionów wyświetleń debiutanckiego teledysku „F Girl” w tydzień."
+   ],
    "source": "https://en.wikipedia.org/wiki/Baby_Dont_Cry",
    "video": {
     "id": "KEUlytSqlsU",
@@ -53555,7 +53975,12 @@
      "note": "własna wytwórnia"
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "W 2006 śpiewała na płycie hip-hopowej grupy Uptown. Zastąpiła tam Yoon Mi-rae, jedną z najważniejszych koreańskich raperek.",
+     "source": "https://en.wikipedia.org/wiki/Jessi_(musician)"
+    }
+   ],
    "achievements": [
     "Pięć piosenek w pierwszej dziesiątce koreańskiej listy, z „Nunu Nana” na czele."
    ],
@@ -53700,8 +54125,15 @@
      "to": null
     }
    ],
-   "facts": [],
-   "achievements": [],
+   "facts": [
+    {
+     "text": "Jego „King Swings Part 2” z 2013 rozpętało w Korei wielką wymianę rapowych zaczepek, nazwaną „Control Diss”.",
+     "source": "https://en.wikipedia.org/wiki/Swings_(rapper)"
+    }
+   ],
+   "achievements": [
+    "Artysta roku 2013 według koreańskiego magazynu hip-hopowego HIPHOPPLAYA."
+   ],
    "source": "https://en.wikipedia.org/wiki/Swings_(rapper)",
    "video": {
     "id": "DTRLSRtTn68",
@@ -54372,7 +54804,12 @@
      "to": null
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "W wieku 12 lat zaśpiewał „So Sick” Ne-Yo w lokalnym konkursie i znalazł się w pierwszej trójce. Mama wrzuciła nagranie na YouTube.",
+     "source": "https://en.wikipedia.org/wiki/Justin_Bieber"
+    }
+   ],
    "achievements": [
     "Dwie Grammy i rekordowe 22 nagrody MTV Europe."
    ],
@@ -54996,7 +55433,12 @@
      "to": null
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Na zamknięciu igrzysk w Londynie w 2012 zaśpiewał „Wish You Were Here” Pink Floyd.",
+     "source": "https://en.wikipedia.org/wiki/Ed_Sheeran"
+    }
+   ],
    "achievements": [
     "Około 200 milionów sprzedanych płyt i singli.",
     "Trasa „÷” była w 2019 najbardziej dochodowa w historii."
@@ -55159,7 +55601,12 @@
      "to": null
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Jako siedemnastolatek prowadził na YouTubie kanał „Charlies Vlogs” z żartami i coverami. Później współtworzył przebój „Stay” Justina Biebera i The Kid LAROI.",
+     "source": "https://en.wikipedia.org/wiki/Charlie_Puth"
+    }
+   ],
    "achievements": [
     "„See You Again” przez 12 tygodni na szczycie Billboard Hot 100."
    ],
@@ -55777,7 +56224,12 @@
      "note": "w USA"
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Jako pierwszy brytyjski zespół dotarli debiutancką płytą na 1. miejsce w USA. Zapisano to w Księdze rekordów Guinnessa.",
+     "source": "https://en.wikipedia.org/wiki/One_Direction"
+    }
+   ],
    "achievements": [
     "Pierwszy zespół, którego cztery pierwsze albumy debiutowały na 1. miejscu w USA."
    ],
@@ -55851,7 +56303,12 @@
      "to": null
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Tremę oswajała, wymyślając sobie sceniczną postać Sashę Carter. To połączenie Sashy Fierce od Beyoncé i June Carter.",
+     "source": "https://en.wikipedia.org/wiki/Adele"
+    }
+   ],
    "achievements": [
     "„25” jako pierwszy album w USA sprzedał się w ponad trzech milionach egzemplarzy w tydzień.",
     "Sześć Grammy za album „21” jednego wieczoru."
@@ -56308,7 +56765,12 @@
      "to": null
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Zaczęła tańczyć na zawodach w wieku sześciu lat, a na TikToku obserwuje ją ponad 88 milionów osób.",
+     "source": "https://en.wikipedia.org/wiki/Addison_Rae"
+    }
+   ],
    "achievements": [
     "Nominacja do Grammy dla najlepszej nowej artystki."
    ],
@@ -56373,7 +56835,12 @@
      "to": null
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Jako dziecko mieszkała trzy lata w Omanie. W 2015 zdobyła dwutygodniowe stypendium berlińskiego baletu państwowego.",
+     "source": "https://en.wikipedia.org/wiki/Tate_McRae"
+    }
+   ],
    "achievements": [
     "„So Close to What” na 1. miejscu Billboard 200."
    ],
@@ -56529,7 +56996,12 @@
      "note": "Kemosabe"
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "W liceum tańczyła popping w profesjonalnej ekipie i brała udział w bitwach tanecznych w całym Los Angeles.",
+     "source": "https://en.wikipedia.org/wiki/Doja_Cat"
+    }
+   ],
    "achievements": [
     "Grammy za „Kiss Me More” i 19 nominacji."
    ],
@@ -56617,7 +57089,12 @@
      "to": null
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Nagrywając pierwszą płytę, wyobrażała sobie muzykę w stylu Sheryl Crow, tylko młodszą. Wyszło „...Baby One More Time”.",
+     "source": "https://en.wikipedia.org/wiki/Britney_Spears"
+    }
+   ],
    "achievements": [
     "Najlepiej sprzedająca się nastoletnia artystka w historii."
    ],
@@ -56697,7 +57174,12 @@
      "to": null
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Zanim wydała pierwszą płytę, zaśpiewała „Reflection”, piosenkę z filmu „Mulan”.",
+     "source": "https://en.wikipedia.org/wiki/Christina_Aguilera"
+    }
+   ],
    "achievements": [
     "Pięć Grammy i ponad 100 milionów sprzedanych płyt i singli."
    ],
@@ -56859,7 +57341,12 @@
      "note": "wcześniej Jive"
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "W Wielkiej Brytanii to najczęściej grana artystka solowa XXI wieku.",
+     "source": "https://en.wikipedia.org/wiki/Pink_(singer)"
+    }
+   ],
    "achievements": [
     "Trzy Grammy i tytuł Kobiety Roku Billboardu 2013."
    ],
@@ -56948,7 +57435,12 @@
      "to": null
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "W domu nie wolno było jeść płatków Lucky Charms, bo słowo „luck” kojarzyło się mamie z Lucyferem.",
+     "source": "https://en.wikipedia.org/wiki/Katy_Perry"
+    }
+   ],
    "achievements": [
     "Jedyny album kobiety z pięcioma numerami jeden w USA, „Teenage Dream”.",
     "Pierwsza osoba z kilkoma teledyskami powyżej miliarda wyświetleń."
@@ -57118,7 +57610,12 @@
      "to": null
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "„Closer” ma w USA osiemnastokrotną platynę. Halsey nie tylko w nim śpiewa, ale też współtworzyła tę piosenkę.",
+     "source": "https://en.wikipedia.org/wiki/Halsey_(singer)"
+    }
+   ],
    "achievements": [
     "„Manic” to najlepiej sprzedający się album w karierze Halsey."
    ],
@@ -57519,7 +58016,12 @@
      "note": "w USA"
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Will Champion trafił do zespołu przypadkiem. Grać miał jego współlokator, ale nie przyszedł, więc za perkusją usiadł Will.",
+     "source": "https://en.wikipedia.org/wiki/Coldplay"
+    }
+   ],
    "achievements": [
     "Najliczniej oglądana trasa w historii, Music of the Spheres.",
     "Najwięcej Brit Awards ze wszystkich zespołów."
@@ -58337,7 +58839,12 @@
      "to": null
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Ma tatuaż ze słowem „river”, na cześć piosenki Joni Mitchell.",
+     "source": "https://en.wikipedia.org/wiki/Gracie_Abrams"
+    }
+   ],
    "achievements": [
     "Nominacja do Grammy dla najlepszej nowej artystki."
    ],
@@ -59029,7 +59536,12 @@
      "note": "razem z własną Sommer House"
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Jej pierwszym singlem było „My Heart Will Go On”, którym jako dziesięciolatka wygrała szwedzki „Mam talent”.",
+     "source": "https://en.wikipedia.org/wiki/Zara_Larsson"
+    }
+   ],
    "achievements": [
     "„Midnight Sun” z pierwszą nominacją do Grammy."
    ],
@@ -59110,7 +59622,16 @@
      "to": null
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "W wieku 12 lat śpiewała w rodzinnym zespole Island Fusion z tatą, bratem i ciocią. Grali karaibską muzykę soca.",
+     "source": "https://en.wikipedia.org/wiki/Meghan_Trainor"
+    },
+    {
+     "text": "„All About That Bass” odrzuciło kilka wytwórni, bo brzmiało za mało nowocześnie.",
+     "source": "https://en.wikipedia.org/wiki/Meghan_Trainor"
+    }
+   ],
    "achievements": [
     "Grammy i album „Title” na 1. miejscu w USA."
    ],
@@ -59949,7 +60470,12 @@
      "to": null
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "„Year 3000” to cover brytyjskiego zespołu Busted.",
+     "source": "https://en.wikipedia.org/wiki/Jonas_Brothers"
+    }
+   ],
    "achievements": [
     "„Sucker” od razu na 1. miejscu Billboard Hot 100."
    ],
@@ -60020,7 +60546,12 @@
      "note": "do 2022 razem z Hollywood"
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "W dzieciństwie zagrała Angelę w serialu o fioletowym dinozaurze Barneyu.",
+     "source": "https://en.wikipedia.org/wiki/Demi_Lovato"
+    }
+   ],
    "achievements": [
     "W 2017 na liście 100 najbardziej wpływowych ludzi magazynu Time."
    ],
@@ -60658,7 +61189,12 @@
      "to": 2021
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "W 1993 prawie podpisali umowę z Mercury Records. Rozmowy upadły, bo rockman John Mellencamp zagroził, że odejdzie z wytwórni.",
+     "source": "https://en.wikipedia.org/wiki/Backstreet_Boys"
+    }
+   ],
    "achievements": [
     "Najlepiej sprzedający się boysband w historii, ponad 150 milionów płyt i singli."
    ],
@@ -61758,7 +62294,16 @@
      "to": 2009
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Kroku moonwalk nauczył go trzy lata przed słynnym występem tancerz Jeffrey Daniel.",
+     "source": "https://en.wikipedia.org/wiki/Michael_Jackson"
+    },
+    {
+     "text": "To jedyny artysta z przebojami w pierwszej dziesiątce w USA w sześciu różnych dekadach.",
+     "source": "https://en.wikipedia.org/wiki/Michael_Jackson"
+    }
+   ],
    "achievements": [
     "13 Grammy i pięć numerów jeden z jednego albumu, „Bad”."
    ],
@@ -61832,7 +62377,12 @@
      "to": null
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Jako małe dziecko mieszkał w Hiroszimie, bo rodzina przeprowadziła się tam, żeby opiekować się chorym dziadkiem.",
+     "source": "https://en.wikipedia.org/wiki/Conan_Gray"
+    }
+   ],
    "achievements": [
     "„Kid Krow” na 5. miejscu Billboard 200."
    ],
@@ -61915,7 +62465,12 @@
      "note": "także Mercury"
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "W wieku około 12 lat był wokalistą swojego pierwszego zespołu, Bloodthirsties.",
+     "source": "https://en.wikipedia.org/wiki/Noah_Kahan"
+    }
+   ],
    "achievements": [
     "Nominacja do Grammy dla najlepszego nowego artysty."
    ],
@@ -61983,7 +62538,12 @@
      "note": "razem z FAX"
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "W ostatniej klasie liceum wrzucała covery na Instagram i tak wypatrzył ją pierwszy menedżer. Weekendy spędzała potem w studiu.",
+     "source": "https://en.wikipedia.org/wiki/Tyla_(South_African_singer)"
+    }
+   ],
    "achievements": [
     "Najmłodsza afrykańska artystka z Grammy w historii.",
     "„Water” to pierwsza od 55 lat piosenka solisty z RPA na Billboard Hot 100."
@@ -62352,7 +62912,12 @@
      "to": null
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Jako pierwsi Australijczycy mieli trzy płyty na 1. miejscu amerykańskiej listy Billboard 200.",
+     "source": "https://en.wikipedia.org/wiki/5_Seconds_of_Summer"
+    }
+   ],
    "achievements": [
     "Pierwszy zespół, którego trzy pierwsze albumy trafiły od razu na 1. miejsce w USA."
    ],
@@ -62930,7 +63495,12 @@
      "note": "własna firma"
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "„Max” w pseudonimie wybrała dlatego, że łączy coś męskiego i kobiecego.",
+     "source": "https://en.wikipedia.org/wiki/Ava_Max"
+    }
+   ],
    "achievements": [
     "„Sweet but Psycho” numerem jeden w 22 krajach."
    ],
@@ -63187,7 +63757,12 @@
      "to": null
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Pisała też dla Beyoncé, na przykład „Pretty Hurts”.",
+     "source": "https://en.wikipedia.org/wiki/Sia"
+    }
+   ],
    "achievements": [
     "„Cheap Thrills” na 1. miejscu Billboard Hot 100."
    ],
@@ -63840,7 +64415,12 @@
      "to": 2010
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "Ich wersja „Sway” trafiła do filmu „Zatańcz ze mną” z 2004.",
+     "source": "https://en.wikipedia.org/wiki/Pussycat_Dolls"
+    }
+   ],
    "achievements": [
     "Około 55 milionów sprzedanych płyt i singli."
    ],
@@ -66412,7 +66992,16 @@
      "note": "własna wytwórnia"
     }
    ],
-   "facts": [],
+   "facts": [
+    {
+     "text": "„Yesterday” ma najwięcej coverów ze wszystkich piosenek świata.",
+     "source": "https://en.wikipedia.org/wiki/The_Beatles"
+    },
+    {
+     "text": "W kwietniu 1964 mieli 12 piosenek naraz na amerykańskiej liście przebojów, w tym całe pierwsze pięć miejsc.",
+     "source": "https://en.wikipedia.org/wiki/The_Beatles"
+    }
+   ],
    "achievements": [
     "20 numerów jeden w USA, najwięcej w historii.",
     "Dziewięć nagród Grammy i Oscar."
