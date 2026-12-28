@@ -1,16 +1,20 @@
 """Wstawia na serwer (folder v1) to, co zatwierdzono w panelu.
 
-python3 skrypty/publikuj.py <plik z propozycjami z panelu>
+python3 skrypty/publikuj.py <pliki z dokumentami z panelu>
     status "tak"    trafia do aplikacji
     status "cofnij" znika z aplikacji
     inne statusy są pomijane
 python3 skrypty/publikuj.py
-    wstawia wszystko z zatwierdzone.json jeszcze raz, po podmianie v1/dane.json
+    wstawia wszystko jeszcze raz, po podmianie v1/dane.json przez nową paczkę
 
-Zatwierdzone wpisy zostają w zatwierdzone.json. Skrypt niczego sam nie wysyła.
+W panelu są dwa rodzaje dokumentów: propozycje nowości (zatwierdzone.json) i poprawki
+tekstów, czyli te z polem klucz (poprawki.json). v1/dane.json zawsze powstaje od nowa:
+baza/dane.json (ostatnia paczka) + zatwierdzone + poprawki. Skrypt niczego sam nie wysyła.
 """
 import hashlib, json, pathlib, re, sys
 from datetime import date, datetime, timedelta, timezone
+
+import teksty
 
 R = pathlib.Path(__file__).resolve().parent.parent
 NEWS_DAYS = 90
@@ -84,54 +88,103 @@ def insert(p, data, news, today):
             o['achievements'].append(p['tytul'])
 
 
+def load(path, empty):
+    return json.loads(path.read_text()) if path.exists() else empty
+
+
+def dump(data):
+    """Taki sam zapis jak w tool/build_data.py aplikacji."""
+    return json.dumps(data, ensure_ascii=False, indent=1)
+
+
+def approved_data(root):
+    """Dane z paczki z zatwierdzonymi wpisami, przed poprawkami tekstów."""
+    data = json.loads((root / 'baza/dane.json').read_text())
+    for p in load(root / 'zatwierdzone.json', {}).values():
+        insert(p, data, [], date.today())
+    return data
+
+
 def publish(root, docs, now):
-    v1, store = root / 'v1', root / 'zatwierdzone.json'
+    v1, base = root / 'v1', root / 'baza'
+    base.mkdir(exist_ok=True)
     raw = (v1 / 'dane.json').read_text()
-    data, info = json.loads(raw), json.loads((v1 / 'wersja.json').read_text())
-    news = json.loads((v1 / 'zapowiedzi.json').read_text())
-    before = json.loads(store.read_text()) if store.exists() else {}
+    info, news = json.loads((v1 / 'wersja.json').read_text()), json.loads((v1 / 'zapowiedzi.json').read_text())
+    before = load(root / 'zatwierdzone.json', {})
+    fixes, labels = load(root / 'poprawki.json', {}), load(root / 'napisy.json', [])
+    old_fixes = dict(fixes)
+
+    # Inna treść niż po naszym ostatnim zapisie oznacza nową paczkę.
+    mark = base / 'wynik.txt'
+    if not mark.exists() or mark.read_text().strip() != hashlib.sha256(raw.encode()).hexdigest():
+        fresh = json.loads(raw)
+        for p in before.values():
+            remove(p, fresh, [])
+        (base / 'dane.json').write_text(dump(fresh))
+    data = json.loads((base / 'dane.json').read_text())
+
     after, done, gone, bad, touched = dict(before), [], [], {}, []
     for i, p in docs.items():
-        if p.get('status') == 'cofnij':
+        if p.get('status') not in ('tak', 'cofnij'):
+            continue
+        key = p.get('klucz')
+        if p['status'] == 'cofnij':
             after.pop(i, None)
+            fixes.pop(key, None)
             gone.append(i)
-        elif p.get('status') == 'tak':
-            if why := check(p, data):
-                bad[i] = why
-                continue
+        elif key:
+            fixes[key] = str(p.get('nowe', '')).strip()
+            done.append(i)
+        elif why := check(p, data):
+            bad[i] = why
+        else:
             host = re.match(r'https://(?:www\.)?([^/]+)', p['url'])[1]
             after[i] = dict(typ=p['typ'], kto=p.get('kto') or '', tytul=p['tytul'].strip(), url=p['url'],
                             zrodlo=p.get('zrodlo') or host, data=p.get('data') or '',
                             rodzaj=p.get('rodzaj') or '')
             done.append(i)
     for p in before.values():
-        remove(p, data, news)
+        if p['typ'] == 'wiadomosc':
+            remove(p, data, news)
     for p in after.values():
         insert(p, data, news, now.date())
     news.sort(key=lambda n: n['date'], reverse=True)
-    for i, p in after.items():
-        if p['typ'] != 'wiadomosc' and before.get(i) != p and (o := owner(data, p['kto'])):
-            if o['name'] not in touched:
-                touched.append(o['name'])
 
-    # Taki sam zapis jak w tool/build_data.py aplikacji.
-    if json.dumps(data, ensure_ascii=False, indent=1) != raw.strip():
+    names = {o['id']: o['name'] for k in ('artists', 'agencies') for o in data[k]}
+    ids = {p['klucz']: i for i, p in docs.items() if p.get('klucz')}
+    for key, why in teksty.apply(data, fixes, {x['k'] for x in labels}).items():
+        bad[ids.get(key, key)] = why
+        if ids.get(key) in done:
+            done.remove(ids[key])
+            fixes.pop(key)
+    changed = [p['kto'] for i, p in after.items() if p['typ'] != 'wiadomosc' and before.get(i) != p]
+    changed += [k.split('/')[1] for k, t in fixes.items() if old_fixes.get(k) != t and not k.startswith('napisy/')]
+    for i in changed:
+        if i in names and names[i] not in touched:
+            touched.append(names[i])
+
+    data['version'] = json.loads(raw)['version']
+    if dump(data) != raw.strip():
         data['version'] = max(int(now.strftime('%Y%m%d%H%M')), data['version'] + 1)
-        raw = json.dumps(data, ensure_ascii=False, indent=1)
+        raw = dump(data)
         (v1 / 'dane.json').write_text(raw)
         info |= dict(version=data['version'], sha256=hashlib.sha256(raw.encode()).hexdigest())
         if touched:
-            info['changes'] = ['nowe ciekawostki i osiągnięcia: ' + ', '.join(touched[:5])
+            info['changes'] = ['nowe i poprawione opisy: ' + ', '.join(touched[:5])
                                + (' i inni' if len(touched) > 5 else '')]
         (v1 / 'wersja.json').write_text(json.dumps(info, ensure_ascii=False))
+    mark.write_text(hashlib.sha256(raw.encode()).hexdigest() + '\n')
     (v1 / 'zapowiedzi.json').write_text(json.dumps(news, ensure_ascii=False))
-    store.write_text(json.dumps(after, ensure_ascii=False, indent=1) + '\n')
+    for name, value in (('zatwierdzone.json', after), ('poprawki.json', fixes)):
+        (root / name).write_text(json.dumps(value, ensure_ascii=False, indent=1) + '\n')
     return dict(ids=done, zdjete=gone, bledy=bad)
 
 
 if __name__ == '__main__':
-    docs = read_export(pathlib.Path(sys.argv[1]).read_text()) if len(sys.argv) > 1 else {}
+    docs = {}
+    for name in sys.argv[1:]:
+        docs |= read_export(pathlib.Path(name).read_text())
     if len(sys.argv) > 1 and not docs:
-        sys.exit('W pliku nie ma żadnych propozycji.')
+        sys.exit('W plikach nie ma żadnych dokumentów z panelu.')
     out = publish(R, docs, datetime.now(timezone.utc))
     print(json.dumps(dict(zatwierdzone=len(out['ids']), zdjete=len(out['zdjete']), bledy=out['bledy']), ensure_ascii=False))
