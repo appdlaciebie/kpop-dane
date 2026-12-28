@@ -41,6 +41,12 @@ class Collect(unittest.TestCase):
         self.assertEqual((again, failed), (items, 2))
 
 
+    def test_worlds(self):
+        d = dict(agencies=[dict(id='jyp', world='kpop'), dict(id='rca', world='pop')], artists=[
+            dict(id='a', stints=[dict(a='rca')]), dict(id='b', stints=[dict(a='rca'), dict(a='jyp')]), dict(id='c', stints=[dict(a='Inna')])])
+        self.assertEqual(zbieraj.worlds(d), dict(jyp='kpop', rca='pop', a='pop', b='kpop', c='kpop'))
+
+
 class Publish(unittest.TestCase):
     def setUp(self):
         self.t = tempfile.TemporaryDirectory()

@@ -1,5 +1,5 @@
 {
- "version": 202612280548,
+ "version": 202612280602,
  "agencies": [
   {
    "id": "hybe",
@@ -1613,6 +1613,11 @@
      "solo": {
       "music": [
        [
+        2026,
+        "Love is Blind",
+        "gościnnie u CODE KUNST"
+       ],
+       [
         2024,
         "Yes or No",
         "singiel"
@@ -1635,7 +1640,8 @@
       ],
       "screen": [],
       "source": "https://en.wikipedia.org/wiki/Jung_Kook"
-     }
+     },
+     "artist": "jungkook"
     }
    ],
    "about": "Najpopularniejszy zespół k-popu na świecie. Sami piszą dużą część tekstów. Po przerwie na służbę wojskową wrócili w komplecie.",
@@ -2218,7 +2224,8 @@
       ],
       "screen": [],
       "source": "https://en.wikipedia.org/wiki/Evan_(singer)"
-     }
+     },
+     "artist": "evan"
     },
     {
      "name": "Jay",
@@ -4703,6 +4710,108 @@
     {
      "t": "Spotify",
      "u": "https://open.spotify.com/artist/4hnHLgMSOiqERWBL4jINP1"
+    }
+   ]
+  },
+  {
+   "id": "jungkook",
+   "name": "Jung Kook",
+   "hangul": "정국",
+   "kind": "solista",
+   "debut": 2023,
+   "members": [],
+   "about": "Najmłodszy członek BTS. Album „Golden” sprzedał się w ponad 2,4 miliona sztuk w pierwszym tygodniu.",
+   "story": "",
+   "stints": [
+    {
+     "a": "hybe",
+     "from": 2023,
+     "to": null,
+     "note": "BigHit Music"
+    }
+   ],
+   "facts": [],
+   "achievements": [],
+   "source": "https://en.wikipedia.org/wiki/Jung_Kook",
+   "video": {
+    "id": "VkpkUWj_hgQ",
+    "title": "Love is Blind"
+   },
+   "profile": {
+    "facts": [
+     "Żeby poprawić taniec przed debiutem, spędził lato 2012 roku na treningach w Los Angeles."
+    ],
+    "sources": [
+     "https://en.wikipedia.org/wiki/Jung_Kook"
+    ],
+    "path": "Po przesłuchaniu do „Superstar K” wybrał Big Hit, bo zobaczył tam rapującego RM.",
+    "power": "Pierwszy Koreańczyk z oficjalną piosenką mundialu. „Dreamers” zaśpiewał na otwarciu w Katarze w 2022 roku.",
+    "uphill": "W 2018 roku w trakcie trasy uraz pięty nie pozwolił mu tańczyć."
+   },
+   "photo": {
+    "file": "4ecf5b93a9",
+    "ratio": 1.0,
+    "author": "K-POPIT 케이팝잇",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jung_Kook_of_BTS,_February_12,_2026_(1).png"
+   },
+   "links": [
+    {
+     "t": "Instagram",
+     "u": "https://www.instagram.com/mnijungkook/"
+    },
+    {
+     "t": "TikTok",
+     "u": "https://www.tiktok.com/@jungkook"
+    },
+    {
+     "t": "Spotify",
+     "u": "https://open.spotify.com/artist/6HaGTQPmzraVmaVxvz6EUc"
+    }
+   ]
+  },
+  {
+   "id": "evan",
+   "name": "EVAN",
+   "hangul": "에반",
+   "kind": "solista",
+   "debut": 2026,
+   "members": [],
+   "about": "Dawniej Heeseung z ENHYPEN. Od czerwca 2026 śpiewa solo, a w styczniu 2027 rusza w pierwszą własną trasę „Everlasting”.",
+   "story": "",
+   "stints": [
+    {
+     "a": "hybe",
+     "from": 2026,
+     "to": null,
+     "note": "Belift Lab"
+    }
+   ],
+   "facts": [],
+   "achievements": [],
+   "source": "https://en.wikipedia.org/wiki/Evan_(singer)",
+   "video": {
+    "id": "CsGENgLpyaw",
+    "title": "Ride or Die"
+   },
+   "profile": {
+    "facts": [],
+    "sources": [
+     "https://en.wikipedia.org/wiki/I-Land"
+    ],
+    "path": "W „I-Land” prowadził na starcie całą grupę, a skończył piąty."
+   },
+   "photo": {
+    "file": "b7760ff4b0",
+    "ratio": 1.0,
+    "author": "K-POPIT 케이팝잇 티비텐",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Heeseung_of_Enhypen_at_Prada_Beauty_event_Sept_11_2024.png"
+   },
+   "links": [
+    {
+     "t": "Instagram",
+     "u": "https://www.instagram.com/h_evva_n/"
     }
    ]
   },
