@@ -1,0 +1,171 @@
+{
+    "at": "2026-12-30T23:09:26.449Z",
+    "zmiany": [
+        {
+            "id": "2RpPN8TrIkw",
+            "data": {
+                "data": "2026-12-24",
+                "kto": "bts",
+                "rodzaj": "soon",
+                "status": "tak",
+                "typ": "wiadomosc",
+                "tytul": "Koncert BTS z Jakarta z trasy „ARIRANG” będzie można obejrzeć na żywo na pokazach „Live Viewing”.",
+                "url": "https://www.youtube.com/watch?v=2RpPN8TrIkw",
+                "zrodlo": "YouTube"
+            }
+        },
+        {
+            "id": "AE8HrVUTqaU",
+            "data": {
+                "data": "2026-12-01",
+                "kto": "niziu",
+                "rodzaj": "out",
+                "status": "tak",
+                "typ": "wiadomosc",
+                "tytul": "NiziU pokazały teledysk do piosenki „Jolly Jolly”.",
+                "url": "https://www.youtube.com/watch?v=AE8HrVUTqaU",
+                "zrodlo": "YouTube"
+            }
+        },
+        {
+            "id": "E2q2W51Bjkw",
+            "data": {
+                "status": "tak",
+                "data": "2026-12-20",
+                "kto": "onf",
+                "rodzaj": "soon",
+                "typ": "wiadomosc",
+                "tytul": "ONF wracają z dziesiątym minialbumem „NOCTURNE”. Zespół pokazał już zwiastun.",
+                "url": "https://www.youtube.com/watch?v=E2q2W51Bjkw",
+                "zrodlo": "YouTube"
+            }
+        },
+        {
+            "id": "JS4rH-CpTVE",
+            "data": {
+                "status": "tak",
+                "data": "2026-12-18",
+                "kto": "iu",
+                "rodzaj": "soon",
+                "typ": "wiadomosc",
+                "tytul": "IU rusza w 2027 roku w światową trasę „A Known Person”. Wśród przystanków jest Bangkok.",
+                "url": "https://www.youtube.com/watch?v=JS4rH-CpTVE",
+                "zrodlo": "YouTube"
+            }
+        },
+        {
+            "id": "REUpBcmDbTE",
+            "data": {
+                "data": "2026-11-20",
+                "kto": "jisoo",
+                "rodzaj": "out",
+                "status": "tak",
+                "typ": "wiadomosc",
+                "tytul": "JISOO śpiewa „Sun Showers” do trzeciej części filmu „Angry Birds”. Jest już teledysk.",
+                "url": "https://www.youtube.com/watch?v=REUpBcmDbTE",
+                "zrodlo": "YouTube"
+            }
+        },
+        {
+            "id": "SW5t0AGq0Lg",
+            "data": {
+                "status": "tak",
+                "data": "2026-12-27",
+                "kto": "iu",
+                "rodzaj": "soon",
+                "typ": "wiadomosc",
+                "tytul": "IU zapowiada teledysk do piosenki „Good girl recipe”. Jest już pierwszy zwiastun.",
+                "url": "https://www.youtube.com/watch?v=SW5t0AGq0Lg",
+                "zrodlo": "YouTube"
+            }
+        },
+        {
+            "id": "SnsYg2ef1Xk",
+            "data": {
+                "status": "tak",
+                "data": "2026-12-27",
+                "kto": "shakira",
+                "rodzaj": "out",
+                "typ": "wiadomosc",
+                "tytul": "Shakira i Rvssian wydali hiszpański remiks piosenki „Dai Dai” z gościnnym udziałem Burna Boya.",
+                "url": "https://www.youtube.com/watch?v=SnsYg2ef1Xk",
+                "zrodlo": "YouTube"
+            }
+        },
+        {
+            "id": "T_wGArLELD0",
+            "data": {
+                "data": "2026-11-30",
+                "kto": "txt",
+                "rodzaj": "out",
+                "status": "tak",
+                "typ": "wiadomosc",
+                "tytul": "TOMORROW X TOGETHER mają nowy animowany teledysk: „Sweet Dreams”.",
+                "url": "https://www.youtube.com/watch?v=T_wGArLELD0",
+                "zrodlo": "YouTube"
+            }
+        },
+        {
+            "id": "UiUPgx8MmG0",
+            "data": {
+                "data": "2026-12-01",
+                "kto": "akmu",
+                "rodzaj": "out",
+                "status": "tak",
+                "typ": "wiadomosc",
+                "tytul": "AKMU wydali teledysk do piosenki „The Guest”.",
+                "url": "https://www.youtube.com/watch?v=UiUPgx8MmG0",
+                "zrodlo": "YouTube"
+            }
+        },
+        {
+            "id": "bts-billboard-2026-12",
+            "data": {
+                "data": "2026-12-01",
+                "kto": "bts",
+                "status": "tak",
+                "typ": "osiagniecie",
+                "tytul": "Najlepszy zespół roku 2026 według Billboardu. Jako pierwsi wygrali to zestawienie trzy razy.",
+                "url": "https://sports.khan.co.kr/en/article/202612011318007",
+                "zrodlo": "Sports Kyunghyang"
+            }
+        },
+        {
+            "id": "olivia-billboard200-2026-12",
+            "data": {
+                "status": "tak",
+                "data": "2026-12-22",
+                "kto": "olivia",
+                "typ": "osiagniecie",
+                "tytul": "Album „You Seem Pretty Sad for a Girl So in Love” był numerem 1 w USA przez sześć tygodni, najdłużej ze wszystkich płyt w 2026 roku.",
+                "url": "https://www.hurriyetdailynews.com/olivia-rodrigos-album-becomes-longest-running-number-one-230844",
+                "zrodlo": "Hürriyet Daily News"
+            }
+        },
+        {
+            "id": "straykids-3racha-2026-12",
+            "data": {
+                "data": "2026-12-02",
+                "kto": "straykids",
+                "status": "tak",
+                "typ": "ciekawostka",
+                "tytul": "Bang Chan ma w koreańskim rejestrze praw autorskich 246 utworów, podobno najwięcej ze wszystkich idoli.",
+                "url": "https://sports.khan.co.kr/en/article/202612020858007",
+                "zrodlo": "Sports Kyunghyang"
+            }
+        },
+        {
+            "id": "yiCVIT5q3Uw",
+            "data": {
+                "data": "2026-12-17",
+                "kto": "straykids",
+                "rodzaj": "out",
+                "status": "tak",
+                "typ": "wiadomosc",
+                "tytul": "Stray Kids pokazali teledysk do piosenki „Irreplaceable”.",
+                "url": "https://www.youtube.com/watch?v=yiCVIT5q3Uw",
+                "zrodlo": "YouTube"
+            }
+        }
+    ]
+}
