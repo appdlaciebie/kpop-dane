@@ -7,13 +7,14 @@ python3 skrypty/zbieraj.py --lista 2026-12-20T00:00:00Z
 Lista kandydatów jest tylko materiałem do przeglądu. Aplikacja jej nie czyta.
 Grupowanie tytułów jest takie samo jak w aplikacji (lib/news.dart).
 """
-import concurrent.futures, html, json, pathlib, re, sys, urllib.request
+import collections, concurrent.futures, html, json, pathlib, re, sys, time, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
 R = pathlib.Path(__file__).resolve().parent.parent
 OUT = R / 'robocze/kandydaci.json'
 DAYS = 45
+PAUSES = (30, 60, 120)
 
 BEHIND = re.compile(
     r'behind|making|vlog|diar(y|ies)|practice|challenge|\bcover\b|reaction|'
@@ -72,16 +73,11 @@ def parse(xml, who, roster, now):
 
 def fetch(url):
     req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (compatible; rss-reader)'})
-    for attempt in (1, 2):
-        try:
-            with urllib.request.urlopen(req, timeout=20) as r:
-                return r.read()
-        except Exception:
-            if attempt == 2:
-                raise
+    with urllib.request.urlopen(req, timeout=20) as r:
+        return r.read()
 
 
-def collect(data, old, now, get=fetch):
+def collect(data, old, now, get=fetch, pauses=PAUSES):
     """Zwraca (kandydaci, liczba kanałów, liczba błędów). Stare wpisy zostają."""
     jobs = []
     for a in data['artists']:
@@ -97,24 +93,34 @@ def collect(data, old, now, get=fetch):
         try:
             xml = get('https://www.youtube.com/feeds/videos.xml?channel_id=' + c)
             return list(parse(xml, who, roster, now))
-        except Exception:
-            return None
+        except Exception as e:
+            return str(getattr(e, 'code', type(e).__name__))
 
-    with concurrent.futures.ThreadPoolExecutor(8) as pool:
-        results = list(pool.map(one, jobs))
+    # YouTube bywa, że odmawia serwerom GitHuba. Kanały bez odpowiedzi są pytane ponownie, coraz spokojniej.
+    results = [''] * len(jobs)
+    for n, pause in enumerate((0, *pauses)):
+        left = [i for i, r in enumerate(results) if isinstance(r, str)]
+        if not left:
+            break
+        time.sleep(pause)
+        with concurrent.futures.ThreadPoolExecutor(max(2, 8 >> n)) as pool:
+            for i, r in zip(left, pool.map(one, [jobs[i] for i in left])):
+                results[i] = r
+        errors = collections.Counter(r for r in results if isinstance(r, str))
+        print(f'Próba {n + 1}: bez odpowiedzi {sum(errors.values())} z {len(jobs)}', dict(errors) or '')
     limit = (now - timedelta(days=DAYS)).strftime('%Y-%m-%d')
     items = [x for x in old if x['data'] >= limit]
     ids, keys = {x['id'] for x in items}, {key(x['tytul']) or x['id'] for x in items}
     stamp = now.strftime('%Y-%m-%dT%H:%M:%SZ')
     for found in results:
-        for x in found or []:
+        for x in found if isinstance(found, list) else []:
             k = key(x['tytul']) or x['id']
             if x['id'] not in ids and k not in keys:
                 ids.add(x['id'])
                 keys.add(k)
                 items.append({**x, 'znaleziono': stamp})
     items.sort(key=lambda x: (x['data'], x['id']), reverse=True)
-    return items, len(jobs), sum(r is None for r in results)
+    return items, len(jobs), sum(isinstance(r, str) for r in results)
 
 
 def worlds(data):
@@ -143,8 +149,8 @@ def main():
         return show(old, sys.argv[2] if len(sys.argv) > 2 else '', worlds(data))
     items, total, failed = collect(data, old, datetime.now(timezone.utc))
     print(f'{total} kanałów, {failed} nie odpowiedziało, {len(items)} filmów na liście')
-    if total and failed > total / 2:
-        sys.exit('Większość kanałów nie odpowiedziała, lista zostaje bez zmian.')
+    if failed == total:
+        sys.exit('Żaden kanał nie odpowiedział, lista zostaje bez zmian.')
     OUT.parent.mkdir(exist_ok=True)
     # Jeden wpis w wierszu, żeby zmiany w historii były czytelne.
     OUT.write_text('[\n' + ',\n'.join(json.dumps(x, ensure_ascii=False) for x in items) + '\n]\n')

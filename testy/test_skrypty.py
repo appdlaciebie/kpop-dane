@@ -38,8 +38,14 @@ class Collect(unittest.TestCase):
         items, total, failed = zbieraj.collect(data(), [], NOW, lambda u: agency if u.endswith('b') else artist)
         self.assertEqual((total, failed), (2, 0))
         self.assertEqual({x['id']: x['kto'] for x in items}, {'aaaaaaaaaaa': 'sk', 'ccccccccccc': 'sk', 'ddddddddddd': 'jyp'})
-        again, _, failed = zbieraj.collect(data(), items, NOW, lambda u: b'<zepsute')
+        again, _, failed = zbieraj.collect(data(), items, NOW, lambda u: b'<zepsute', ())
         self.assertEqual((again, failed), (items, 2))
+        tries = []
+        def flaky(u):
+            tries.append(u)
+            return artist if len(tries) > 2 else b'<zepsute'
+        self.assertEqual(zbieraj.collect(data(), [], NOW, flaky, (0,))[2], 0)
+        self.assertEqual(len(tries), 4)
 
 
     def test_worlds(self):
