@@ -38,8 +38,31 @@ class Collect(unittest.TestCase):
         items, total, failed = zbieraj.collect(data(), [], NOW, lambda u: agency if u.endswith('b') else artist)
         self.assertEqual((total, failed), (2, 0))
         self.assertEqual({x['id']: x['kto'] for x in items}, {'aaaaaaaaaaa': 'sk', 'ccccccccccc': 'sk', 'ddddddddddd': 'jyp'})
-        again, _, failed = zbieraj.collect(data(), items, NOW, lambda u: b'<zepsute')
+        again, _, failed = zbieraj.collect(data(), items, NOW, lambda u: b'<zepsute', ())
         self.assertEqual((again, failed), (items, 2))
+        tries = []
+        def flaky(u):
+            tries.append(u)
+            return artist if len(tries) > 2 else b'<zepsute'
+        self.assertEqual(zbieraj.collect(data(), [], NOW, flaky, (0,))[2], 0)
+        self.assertEqual(len(tries), 4)
+
+    def test_films_for_app(self):
+        artist = feed(('aaaaaaaaaaa', 'Stray Kids vlog', '2026-12-27')).replace(
+            b'</published>', b'</published><link rel="alternate" href="https://www.youtube.com/shorts/aaaaaaaaaaa"/>')
+        agency = feed(('aaaaaaaaaaa', 'Stray Kids vlog', '2026-12-27'), ('ddddddddddd', 'Coś innego', '2026-12-26'))
+        films, seen = {'zzzzzzzzzzz': dict(id='zzzzzzzzzzz', d='2026-10-01T00:00:00+00:00', t='Stary')}, {}
+        items, _, _ = zbieraj.collect(data(), [], NOW, lambda u: agency if u.endswith('b') else artist, films=films, seen=seen)
+        self.assertEqual(items, [])
+        self.assertEqual(films, {
+            'aaaaaaaaaaa': dict(id='aaaaaaaaaaa', d='2026-12-27T09:00:00+00:00', t='Stray Kids vlog', a='sk', s=1, g='jyp'),
+            'ddddddddddd': dict(id='ddddddddddd', d='2026-12-26T09:00:00+00:00', t='Coś innego', g='jyp')})
+        self.assertTrue(zbieraj.fresh(data(), seen, NOW))
+        # Kanały milczą: filmy zostają, ale po dobie lista nie udaje świeżej.
+        later = datetime(2026, 12, 30, tzinfo=timezone.utc)
+        zbieraj.collect(data(), [], later, lambda u: b'<zepsute', (), films, seen)
+        self.assertEqual(len(films), 2)
+        self.assertFalse(zbieraj.fresh(data(), seen, later))
 
 
     def test_worlds(self):
