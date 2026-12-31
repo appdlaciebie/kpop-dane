@@ -70,5 +70,50 @@
   "zrodlo": "YouTube",
   "data": "2026-12-17",
   "rodzaj": "out"
+ },
+ "E2q2W51Bjkw": {
+  "typ": "wiadomosc",
+  "kto": "onf",
+  "tytul": "ONF wracają z dziesiątym minialbumem „NOCTURNE”. Zespół pokazał już zwiastun.",
+  "url": "https://www.youtube.com/watch?v=E2q2W51Bjkw",
+  "zrodlo": "YouTube",
+  "data": "2026-12-20",
+  "rodzaj": "soon"
+ },
+ "JS4rH-CpTVE": {
+  "typ": "wiadomosc",
+  "kto": "iu",
+  "tytul": "IU rusza w 2027 roku w światową trasę „A Known Person”. Wśród przystanków jest Bangkok.",
+  "url": "https://www.youtube.com/watch?v=JS4rH-CpTVE",
+  "zrodlo": "YouTube",
+  "data": "2026-12-18",
+  "rodzaj": "soon"
+ },
+ "SW5t0AGq0Lg": {
+  "typ": "wiadomosc",
+  "kto": "iu",
+  "tytul": "IU zapowiada teledysk do piosenki „Good girl recipe”. Jest już pierwszy zwiastun.",
+  "url": "https://www.youtube.com/watch?v=SW5t0AGq0Lg",
+  "zrodlo": "YouTube",
+  "data": "2026-12-27",
+  "rodzaj": "soon"
+ },
+ "SnsYg2ef1Xk": {
+  "typ": "wiadomosc",
+  "kto": "shakira",
+  "tytul": "Shakira i Rvssian wydali hiszpański remiks piosenki „Dai Dai” z gościnnym udziałem Burna Boya.",
+  "url": "https://www.youtube.com/watch?v=SnsYg2ef1Xk",
+  "zrodlo": "YouTube",
+  "data": "2026-12-27",
+  "rodzaj": "out"
+ },
+ "olivia-billboard200-2026-12": {
+  "typ": "osiagniecie",
+  "kto": "olivia",
+  "tytul": "Album „You Seem Pretty Sad for a Girl So in Love” był numerem 1 w USA przez sześć tygodni, najdłużej ze wszystkich płyt w 2026 roku.",
+  "url": "https://www.hurriyetdailynews.com/olivia-rodrigos-album-becomes-longest-running-number-one-230844",
+  "zrodlo": "Hürriyet Daily News",
+  "data": "2026-12-22",
+  "rodzaj": ""
  }
 }
