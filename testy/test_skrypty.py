@@ -65,6 +65,10 @@ class Collect(unittest.TestCase):
         self.assertFalse(zbieraj.fresh(data(), seen, later))
 
 
+    def test_fixed_channel_wins(self):
+        d = zbieraj.with_channels(data(), {'sk': 'UC' + 'z' * 22})
+        self.assertEqual(zbieraj.channel(d['artists'][0]['links']), 'UC' + 'z' * 22)
+
     def test_worlds(self):
         d = dict(agencies=[dict(id='jyp', world='kpop'), dict(id='rca', world='pop')], artists=[
             dict(id='a', stints=[dict(a='rca')]), dict(id='b', stints=[dict(a='rca'), dict(a='jyp')]), dict(id='c', stints=[dict(a='Inna')])])

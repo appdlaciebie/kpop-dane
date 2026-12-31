@@ -15,6 +15,7 @@ To nieoficjalny projekt, niezwiązany z wytwórniami ani artystami.
 
 - `v1/nowosci.json`: wszystkie filmy z oficjalnych kanałów z 31 dni, zbierane kilka razy dziennie przez `skrypty/zbieraj.py`. Aplikacja od 0.7.2 czyta je w „Co nowego”.
 - `robocze/kandydaci.json`: filmy znalezione codziennie przez `skrypty/zbieraj.py`. Materiał do przeglądu, aplikacja go nie czyta.
+- `skrypty/kanaly.json`: właściwe kanały artystów, u których w danych aplikacji kanału brakuje albo jest pomylony.
 - `zatwierdzone.json`: wpisy zatwierdzone ręcznie.
 - `poprawki.json`: teksty poprawione ręcznie, klucz i nowa treść. Listę kluczy daje `skrypty/teksty.py`.
 - `napisy.json`: napisy z kodu aplikacji, które można podmienić (pole `napisy` w `v1/dane.json`).
