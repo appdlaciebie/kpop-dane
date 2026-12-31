@@ -18,6 +18,7 @@ from datetime import datetime, timedelta, timezone
 R = pathlib.Path(__file__).resolve().parent.parent
 OUT = R / 'robocze/kandydaci.json'
 APP = R / 'v1/nowosci.json'
+FIXED = R / 'skrypty/kanaly.json'  # kanały, których w danych aplikacji brakuje albo są pomylone
 SEEN = R / 'robocze/kanaly.json'  # kiedy który kanał ostatnio odpowiedział
 DAYS = 45
 APP_DAYS = 31
@@ -51,6 +52,14 @@ def channel(links):
         m = re.search(r'youtube\.com/channel/(UC[\w-]{22})', l['u'])
         if m:
             return m[1]
+
+
+def with_channels(data, fixed):
+    """Wstawia poprawione kanały na początek linków, tylko na potrzeby zbierania."""
+    for a in data['artists']:
+        if c := fixed.get(a['id']):
+            a['links'] = [dict(t='yt', u='https://www.youtube.com/channel/' + c), *a['links']]
+    return data
 
 
 def named(title, roster):
@@ -112,6 +121,8 @@ def collect(data, old, now, get=fetch, pauses=PAUSES, films=None, seen=None):
         c, who, roster = job
         try:
             xml = get('https://www.youtube.com/feeds/videos.xml?channel_id=' + c)
+            if b'<entry' not in xml:
+                print('Pusty kanał, sprawdź adres:', who['name'], c)
             return list(parse(xml, who, roster, now))
         except Exception as e:
             return str(getattr(e, 'code', type(e).__name__))
@@ -185,6 +196,7 @@ def main():
     data = json.loads((R / 'v1/dane.json').read_text())
     if sys.argv[1:2] == ['--lista']:
         return show(old, sys.argv[2] if len(sys.argv) > 2 else '', worlds(data))
+    with_channels(data, json.loads(FIXED.read_text()))
     now = datetime.now(timezone.utc)
     app = json.loads(APP.read_text()) if APP.exists() else dict(czas='', filmy=[])
     films = {f['id']: f for f in app['filmy']}
