@@ -1,0 +1,99 @@
+{
+ "at": "2026-12-31T00:32:29Z",
+ "propozycje": [
+  {
+   "id": "9y7RihYha8w",
+   "data": {
+    "typ": "wiadomosc",
+    "swiat": "kpop",
+    "kto": "xlov",
+    "nazwa": "XLOV",
+    "tytul": "XLOV będą mieć swój oficjalny lightstick. Zespół pokazał już jego zapowiedź.",
+    "oryginal": "XLOV OFFICIAL LIGHT STICK PREVIEW",
+    "url": "https://www.youtube.com/watch?v=9y7RihYha8w",
+    "zrodlo": "YouTube",
+    "data": "2026-12-28",
+    "rodzaj": "soon",
+    "status": "czeka",
+    "dodano": "2026-12-31T00:32:29Z"
+   }
+  },
+  {
+   "id": "4kdaKZnRtLQ",
+   "data": {
+    "typ": "wiadomosc",
+    "swiat": "pop",
+    "kto": "sza",
+    "nazwa": "SZA",
+    "tytul": "SZA pokazała oficjalny teledysk do piosenki „Low”. Gościem jest Travis Scott.",
+    "oryginal": "SZA - Low (Official Video) ft. Travis Scott",
+    "url": "https://www.youtube.com/watch?v=4kdaKZnRtLQ",
+    "zrodlo": "YouTube",
+    "data": "2026-12-29",
+    "rodzaj": "out",
+    "status": "czeka",
+    "dodano": "2026-12-31T00:32:29Z"
+   }
+  },
+  {
+   "id": "cortis-apple-music-2026-12",
+   "data": {
+    "typ": "osiagniecie",
+    "swiat": "kpop",
+    "kto": "cortis",
+    "nazwa": "CORTIS",
+    "tytul": "„REDRED” to numer 1 roku 2026 w koreańskim Apple Music. Wcześniej nie udało się to żadnej piosence boysbandu.",
+    "url": "https://sports.khan.co.kr/en/article/202612011457007",
+    "zrodlo": "Sports Kyunghyang",
+    "data": "2026-12-01",
+    "status": "czeka",
+    "dodano": "2026-12-31T00:32:29Z"
+   }
+  },
+  {
+   "id": "txt-oricon-2026-12",
+   "data": {
+    "typ": "osiagniecie",
+    "swiat": "kpop",
+    "kto": "txt",
+    "nazwa": "TOMORROW X TOGETHER",
+    "tytul": "Jako pierwsi artyści spoza Japonii mają 15 płyt z rzędu na szczycie tygodniowej listy albumów Oricon.",
+    "url": "https://sports.khan.co.kr/en/article/202612270419007",
+    "zrodlo": "Sports Kyunghyang",
+    "data": "2026-12-27",
+    "status": "czeka",
+    "dodano": "2026-12-31T00:32:29Z"
+   }
+  },
+  {
+   "id": "katseye-spotify-2026-12",
+   "data": {
+    "typ": "osiagniecie",
+    "swiat": "kpop",
+    "kto": "katseye",
+    "nazwa": "KATSEYE",
+    "tytul": "Przełomowy artysta roku 2026 na Spotify. Ich piosenek słuchano tam w tym roku ponad 3 miliardy razy.",
+    "url": "https://www.musicbusinessworldwide.com/spotify-wrapped-2026-bad-bunny-is-the-platforms-most-streamed-artist-globally-for-a-record-fifth-time-with-over-19-5bn-streams/",
+    "zrodlo": "Music Business Worldwide",
+    "data": "2026-12-02",
+    "status": "czeka",
+    "dodano": "2026-12-31T00:32:29Z"
+   }
+  },
+  {
+   "id": "ariana-santa-tell-me-2026-12",
+   "data": {
+    "typ": "osiagniecie",
+    "swiat": "pop",
+    "kto": "arianagrande",
+    "nazwa": "Ariana Grande",
+    "tytul": "Świąteczne „Santa Tell Me” z 2014 roku znów jest na 5. miejscu Billboard Hot 100. Wyżej ta piosenka nigdy nie była.",
+    "url": "https://ratingsgamemusic.com/2026/12/28/top-5-singles-billboard-hot-100-december-28-2026-mariah-carey/",
+    "zrodlo": "Ratings Game Music",
+    "data": "2026-12-28",
+    "status": "czeka",
+    "dodano": "2026-12-31T00:32:29Z"
+   }
+  }
+ ]
+}
